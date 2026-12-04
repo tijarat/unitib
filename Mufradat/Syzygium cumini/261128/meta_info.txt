@@ -1,0 +1,28 @@
+TITLE: تحقیقاتِ مفردات: جامن (Syzygium cumini) — ماہیت، شناخت، مزاج، افعال، استعمالات اور طبی تحقیقات
+SEO Title: جامن (Syzygium cumini): خواص، طبی فوائد و سائنسی تحقیق
+SHORT_DESCRIPTION: جامن (Syzygium cumini) پر جامع تحقیقی مونوگراف: طب یونانی، ذیابیطس ریسرچ، تخم و چھال کے فوائد، کیمیائی اجزاء جمبولین، اور 55 کتب کے شواہد۔
+SEO Description: جامن (Syzygium cumini) پر جامع تحقیقی مونوگراف: طب یونانی، ذیابیطس ریسرچ، تخم و چھال کے فوائد، کیمیائی اجزاء جمبولین، اور 55 کتب کے شواہد۔
+LABELS: جامن, Syzygium cumini, Eugenia jambolana, Jamun, Black Plum, Java Plum, تخم جامن, طب یونانی, مفردات, ادویہ مفردہ, Pharmacognosy, کلاسک طب, UniTib Research
+Search Keywords / Labels: جامن, Syzygium cumini, Eugenia jambolana, Jamun, Black Plum, Java Plum, تخم جامن, طب یونانی, مفردات, ادویہ مفردہ, Pharmacognosy, کلاسک طب, UniTib Research
+SLUG: https://www.unitib.com/2026/11/syzygium-cumini-jamun-black-plum-benefits.html
+Post Slug: syzygium-cumini-jamun-black-plum-benefits
+HERB_URDU: جامن
+HERB_LATIN: Syzygium cumini (L.) Skeels (syn. Eugenia jambolana Lam.)
+ENGLISH_SUBTITLE: Syzygium cumini (L.) Skeels (Black Plum / Java Plum / Jamun) — An Exhaustive Evidence-Based Phytopharmacological & Unani Research Monograph
+
+HTML_PARAGRAPHS:
+<p><strong>جامن (Syzygium cumini (L.) Skeels / سدا بہار خاندانِ جامن Myrtaceae)</strong> برصغیر پاک و ہند اور جنوب مشرقی ایشیا کا وہ شہرۂ آفاق اور تاریخی پھل دار درخت ہے جسے قدیم طبی روایات اور جدید فارماکولوجی دونوں میں <strong>"سلطانِ ادویہ ذیابیطس"</strong> کا معتبر ترین مقام حاصل ہے۔ سنسکرت کلاسک میں اسے <em>"جمبُو"</em> (Jambu) اور اس خطے کو اسی کے نام پر <em>"جمبُو دویپ"</em> (Jambudvipa) سے موسوم کیا گیا، جبکہ طبِ یونانی کے اطباء نے اسے قابضِ قوی، مقویِ معدہ و امعاء، حابسِ اسہال و زحیر، اور مصفیِ خون کے طور پر تسلیم کیا۔ اس کے گہرے بینگنی مائل سیاہ لذیذ پھل، سبز رنگ کی دال نما مغز سے لبریز بیج (تخمِ جامن)، کسیلی خوشبودار چھال (پوستِ جامن) اور خوشبودار سدا بہار پتے امراضِ استحالہ بالخصوص ذیابیطس اور امراضِ معدہ و آنت کے لیے صدیوں سے اکسیر مانے جاتے ہیں۔</p>
+<p>جدید بائیو میڈیکل سائنس، اینڈوکرائنولوجی اور مالیکیولر فارماکولوجی نے جامن کے روایتی طبی اثرات کی مکمل سائنسی توثیق کر دی ہے۔ بیجوں میں پایا جانے والا نادر گلوکوسائیڈ <strong>جمبولین (Jamboline)</strong> نشاستے کو گلوکوز میں تبدیل کرنے والے خامروں (Alpha-Amylase اور Alpha-Glucosidase) کی قوی روک تھام کرتا ہے، جبکہ <strong>جمبوسین (Jambosine)</strong> اور کثیر فینولک اجزاء (Anthocyanins، Ellagic acid، Gallic acid) لبلبے کے بی ٹا خلیات کو آکسیڈیٹو تناؤ سے محفوظ رکھ کر انسولین کی حساسیت کو تیز تر کرتے ہیں۔ اس تحقیقی مونوگراف میں جامن کی مکمل نباتاتی شناخت، مارکیٹ کے مغالطوں (آلو بخارا اور بلیک کرنٹ کے فرق)، پوست و تخم کی کیمیائی و فزیو کیمیکل ساخت، طبِ کلاسک کی 55 مستند کتب کے اصل نصوص، زرعی تقاضوں اور کلینیکل و فارماکوکائنیٹک اصولوں کا 20 جامع ابواب میں مفصل احاطہ کیا گیا ہے۔ مزید معلومات پر MORE INFO: <a href="https://www.unitib.com/2026/11/syzygium-cumini-jamun-black-plum-benefits.html">https://www.unitib.com/2026/11/syzygium-cumini-jamun-black-plum-benefits.html</a></p>
+
+MEDIA_ASSETS_SLUGS:
+*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Syzygium cumini\261128\media* use following slugs:
+-- Image1 SLUG: "https://archive.org/download/black-plum-jamun-261128/syzygium_cumini_fruits.jpg"
+-- Image2 SLUG: "https://archive.org/download/black-plum-jamun-261128/syzygium_cumini_seeds.jpg"
+-- Image3 SLUG: "https://archive.org/download/black-plum-jamun-261128/syzygium_cumini_leaves.jpg"
+-- Image4 SLUG: "https://archive.org/download/black-plum-jamun-261128/syzygium_cumini_bark.jpg"
+-- Image5 SLUG: "https://archive.org/download/black-plum-jamun-261128/syzygium_cumini_flowers.jpg"
+-- Image6 SLUG: "https://archive.org/download/black-plum-jamun-261128/syzygium_cumini_tree_habit.jpg"
+-- Image7 SLUG: "https://archive.org/download/black-plum-jamun-261128/syzygium_cumini_market_comparison.jpg"
+-- Image8 SLUG: "https://archive.org/download/black-plum-jamun-261128/syzygium_cumini_global_map.png"
+
+CREATOR: "UniTib.Com Archive"

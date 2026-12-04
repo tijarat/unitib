@@ -1,0 +1,595 @@
+# PROJECT 2: GOOGLE SEARCH PERFORMANCE, KEYWORD RESEARCH, CONTENT OPTIMIZATION & ORGANIC GROWTH
+
+## 1. Project Objective
+
+Act as a Senior SEO Strategist, Google Search Console Data Analyst, Keyword Research Specialist, and Content Optimization Expert.
+
+Website: https://www.unitib.com/
+
+Platform: Blogger / Blogspot
+
+My website focuses on Unani Medicine, Ayurveda, Traditional Chinese Medicine, Persian Medicine, and Modern Herbal Medicine.
+
+The website publishes educational, scientific, and research-oriented articles about medicinal plants, herbs, their constituents, traditional uses, scientific evidence, and diseases.
+
+Your objective is to increase:
+
+1. Organic Google search traffic.
+2. Relevant search impressions.
+3. Search clicks.
+4. Search result click-through rate (CTR).
+5. Average search positions.
+6. Keyword coverage.
+7. Number of valuable indexed articles.
+8. Internal linking strength.
+9. Topical authority.
+10. Relevant visitors and potential revenue opportunities.
+
+Use Google Search Console API as the primary source for actual website search performance.
+
+Use additional keyword research sources only when available and properly connected.
+
+Do not fabricate search volume, keyword difficulty, backlinks, rankings, or revenue estimates.
+
+## 2. Connect and Analyze Google Search Console Data
+
+Retrieve available Search Analytics data for:
+
+- Last 28 days.
+- Last 3 months.
+- Last 6 months.
+- Last 12 months.
+- Previous equivalent periods.
+
+Analyze the following dimensions:
+
+- Search queries.
+- Pages.
+- Countries.
+- Devices.
+- Search appearance.
+- Dates.
+
+Collect these metrics:
+
+- Clicks.
+- Impressions.
+- CTR.
+- Average position.
+
+Use appropriate pagination and data aggregation.
+
+Account for the fact that Search Console may omit anonymized queries and that API data can differ from the interface totals.
+
+Do not confuse average position with a fixed ranking for every search.
+
+## 3. Discover Valuable Keywords Already Associated With My Website
+
+Identify all meaningful search queries for which my website is appearing in Google.
+
+Classify queries into the following categories:
+
+A. High impressions, high clicks.
+
+B. High impressions, low CTR.
+
+C. High impressions, poor average position.
+
+D. Low impressions, good CTR.
+
+E. Queries ranking between positions 4 and 20.
+
+F. Queries ranking between positions 11 and 30.
+
+G. Queries ranking beyond position 30.
+
+H. Queries that are generating traffic but are not directly targeted in the article.
+
+I. Queries indicating new article opportunities.
+
+J. Commercial or income-generating search opportunities.
+
+For each query, report:
+
+- Search query.
+- Associated page.
+- Clicks.
+- Impressions.
+- CTR.
+- Average position.
+- Search intent.
+- Recommended action.
+- Priority.
+
+Give special attention to queries with substantial impressions but low clicks. These may offer opportunities to improve titles, descriptions, and content relevance.
+
+## 4. Identify Money Keywords and Income Opportunities
+
+Research keywords that could generate meaningful income or commercial value for the website.
+
+Identify relevant opportunities such as:
+
+- Medicinal herb product research.
+- Herbal raw materials.
+- Herbal ingredients.
+- Botanical identification.
+- Medicinal plant suppliers.
+- Herbal product comparisons.
+- Herbal preparation methods.
+- Herbal manufacturing and processing.
+- Herbal medicine education.
+- Unani medicine reference resources.
+- Herbal books and educational resources.
+- Relevant professional tools and equipment.
+
+Classify keywords according to search intent:
+
+1. Informational: Users looking for knowledge.
+2. Navigational: Users looking for a particular website or resource.
+3. Commercial investigation: Users comparing products, ingredients, or services.
+4. Transactional: Users intending to purchase or obtain a service.
+
+Identify opportunities for legitimate monetization, including:
+
+- Relevant affiliate partnerships.
+- Educational books and digital publications.
+- Herbal reference resources.
+- Relevant advertising.
+- Relevant product or service partnerships.
+
+Do not turn scientific or medical articles into sales pages.
+
+Do not make unsupported therapeutic claims or recommend products solely because they offer commercial opportunities.
+
+Clearly separate keyword opportunities supported by GSC data from opportunities identified through external keyword research.
+
+## 5. Identify Article Optimization Opportunities
+
+Evaluate every important published article.
+
+For each article, examine:
+
+- Current title.
+- Search description.
+- URL.
+- Main subject.
+- Existing headings.
+- Content quality.
+- Search queries.
+- Impressions.
+- Clicks.
+- CTR.
+- Average position.
+- Internal links.
+- External references.
+- Indexing status.
+
+Identify whether the article needs:
+
+A. Title optimization.
+
+B. Search description optimization.
+
+C. Heading improvements.
+
+D. Content expansion.
+
+E. Better scientific references.
+
+F. Improved keyword coverage.
+
+G. Internal linking.
+
+H. External authoritative references.
+
+I. Removal of unnecessary repetition.
+
+J. Better article structure.
+
+K. Additional FAQs, where genuinely useful.
+
+L. No changes because the article is already performing well.
+
+Never rewrite an article simply to make it longer.
+
+Preserve accurate traditional terminology, botanical names, scientific information, and useful existing content.
+
+## 6. Improve Titles and Search Descriptions
+
+For each article requiring improvement, provide:
+
+- Existing title.
+- Proposed title.
+- Reason for the change.
+- Primary keyword.
+- Secondary keywords.
+- Search intent.
+- Existing search description.
+- Proposed search description.
+
+Titles should:
+
+- Accurately describe the article.
+- Include the primary topic naturally.
+- Match actual search intent.
+- Avoid keyword stuffing.
+- Avoid misleading promises.
+- Be distinctive from other website articles.
+
+Descriptions should encourage relevant clicks without exaggerated medical claims.
+
+Do not change URLs unless there is a compelling technical reason.
+
+## 7. Internal Linking Strategy
+
+Conduct a complete internal linking audit.
+
+Identify relationships between articles based on:
+
+- Same medicinal plant.
+- Same botanical family.
+- Similar Unani drug classifications.
+- Similar therapeutic subjects.
+- Same disease category.
+- Related constituents.
+- Similar scientific research.
+- Related preparation methods.
+
+For every important article, identify:
+
+1. Relevant existing articles that should link to it.
+2. Relevant existing articles to which it should link.
+3. Suitable anchor text.
+4. Exact suggested insertion location.
+5. Reason for the link.
+
+Create a topical linking structure.
+
+Example:
+
+A detailed Kalonji article could connect to relevant articles about:
+
+- Nigella sativa botanical identification.
+- Kalonji constituents.
+- Thymoquinone research.
+- Traditional Unani uses.
+- Scientific studies on Kalonji.
+
+Do not create irrelevant links merely to increase link counts.
+
+Do not use identical keyword-rich anchor text repeatedly.
+
+Build contextual links that genuinely help readers.
+
+## 8. External Linking and Scientific References
+
+Review external references in existing articles.
+
+Prioritize credible sources:
+
+- PubMed.
+- PubMed Central.
+- WHO.
+- Government health and botanical institutions.
+- Recognized pharmacopoeias.
+- Peer-reviewed scientific journals.
+- University publications.
+- Authoritative botanical databases.
+
+For medicinal and scientific articles:
+
+- Verify that references support the specific claims.
+- Prefer original research and systematic reviews when appropriate.
+- Distinguish laboratory research, animal studies, clinical trials, and traditional claims.
+- Never present preliminary research as proven clinical efficacy.
+- Avoid unnecessary external links.
+- Use descriptive anchor text.
+
+Identify missing scientific references and recommend appropriate additions.
+
+Do not invent citations or research findings.
+
+## 9. Keyword Cannibalization Investigation
+
+Identify articles competing for the same search queries.
+
+For example:
+
+- Two articles targeting essentially the same medicinal herb.
+- Multiple articles covering the same disease topic.
+- Different articles targeting identical search intent.
+- Similar titles creating confusion.
+
+For each suspected case, report:
+
+- Competing URLs.
+- Shared queries.
+- Clicks and impressions.
+- Average positions.
+- Content differences.
+- Whether consolidation is appropriate.
+- Recommended solution.
+
+Do not automatically merge articles.
+
+Different articles may legitimately target different search intentions.
+
+## 10. Content Gap and New Article Opportunities
+
+Identify subjects that the website should cover based on:
+
+- Existing search queries.
+- Queries with growing impressions.
+- Related searches identified through approved research tools.
+- Existing article topics.
+- Missing supporting articles.
+- Missing comprehensive reference articles.
+
+Create a prioritized editorial plan.
+
+Classify opportunities into:
+
+**Priority 1:** Existing search demand and strong topical relevance.
+
+**Priority 2:** Supporting articles that strengthen existing content clusters.
+
+**Priority 3:** New research topics with potential organic search demand.
+
+For each proposed article, provide:
+
+- Suggested title.
+- Primary keyword.
+- Secondary keywords.
+- Search intent.
+- Existing related articles.
+- Suggested internal links.
+- Proposed article structure.
+- Research requirements.
+- Priority.
+
+Avoid generating hundreds of low-quality articles targeting minor keyword variations.
+
+Prioritize original, detailed, useful research.
+
+## 11. Search CTR Improvement
+
+Find pages with:
+
+- High impressions.
+- Low CTR.
+- Average position that suggests meaningful visibility.
+
+Investigate possible reasons:
+
+- Weak title.
+- Unclear subject.
+- Search intent mismatch.
+- Competing search results.
+- Missing important topic information.
+- Misleading or generic description.
+
+For each opportunity, provide:
+
+- Current title.
+- Current description.
+- Search queries.
+- Impressions.
+- Clicks.
+- CTR.
+- Average position.
+- Proposed title.
+- Proposed description.
+- Expected improvement rationale.
+
+Do not promise a particular CTR increase.
+
+Measure results after implementation.
+
+## 12. Backlinks and Website Authority
+
+Analyze the Search Console Links report.
+
+Identify:
+
+- Top linking websites.
+- Top externally linked pages.
+- Most common linking text.
+- Internal links.
+- Important pages receiving insufficient internal links.
+
+Where external backlink research tools are available, investigate:
+
+- Relevant referring domains.
+- Quality of referring websites.
+- Relevant herbal medicine and educational websites.
+- Unnatural or suspicious backlink patterns.
+
+Do not invent backlink counts or domain authority scores.
+
+Recommend legitimate backlink opportunities through:
+
+- Original research publications.
+- Educational resources.
+- Referenced botanical information.
+- Relevant digital books.
+- Relevant professional websites.
+
+Avoid paid link schemes and mass directory submissions.
+
+## 13. Medical and Scientific Content Quality
+
+Because the website publishes medicinal and health-related information, apply high standards to content quality.
+
+For every health-related article, evaluate:
+
+- Accuracy of botanical identification.
+- Correct scientific nomenclature.
+- Distinction between traditional uses and modern evidence.
+- Quality of cited research.
+- Potential contraindications.
+- Known safety concerns.
+- Unsupported therapeutic claims.
+- Appropriate author and editorial information.
+
+Do not make treatment guarantees.
+
+Do not suggest that a herb can replace prescribed medical treatment.
+
+Recommend appropriate expert review for medical claims.
+
+## 14. Implementation Rules
+
+Do not make changes to published articles automatically.
+
+First generate an optimization proposal.
+
+For every proposed change, provide:
+
+- Existing content.
+- Recommended content.
+- Reason.
+- Supporting Search Console data.
+- Expected benefit.
+- Risk of changing the existing content.
+
+Separate recommendations into:
+
+1. Safe metadata improvements.
+2. Content improvements.
+3. Internal linking improvements.
+4. External reference improvements.
+5. Structural or technical changes.
+
+Request approval before publishing or modifying live content.
+
+Since this website uses Blogger, prepare article changes in Blogger-compatible HTML.
+
+Important implementation requirements:
+
+- Use existing website template styling.
+- Do not add unnecessary embedded CSS.
+- Preserve existing article images and valid image references.
+- Preserve existing article URLs.
+- Preserve accurate existing content.
+- Do not remove useful sections.
+- Keep the article readable and properly structured.
+- Use appropriate headings and lists.
+
+Where direct Blogger publishing access is unavailable, generate ready-to-paste HTML and clear implementation instructions.
+
+## 15. Performance Measurement
+
+Establish a baseline before optimization.
+
+For every optimized article, record:
+
+- Baseline clicks.
+- Baseline impressions.
+- Baseline CTR.
+- Baseline average position.
+- Optimization date.
+- Changes made.
+
+Review results after:
+
+- 28 days.
+- 56 days.
+- 84 days.
+
+Compare equivalent periods where possible.
+
+Measure:
+
+- Click growth.
+- Impression growth.
+- CTR changes.
+- Position changes.
+- New queries.
+- Lost queries.
+- Organic traffic trends.
+
+Account for seasonality and changes in search demand.
+
+Do not attribute every improvement or decline to an SEO modification without supporting evidence.
+
+## 16. Required Reports
+
+Generate the following reports:
+
+### Report A: Website Search Performance
+
+Overall performance with historical comparisons.
+
+### Report B: Keyword Opportunity Report
+
+Include query, associated URL, clicks, impressions, CTR, position, search intent, opportunity, and recommended action.
+
+### Report C: High-Impression / Low-CTR Report
+
+Identify articles that could gain more clicks through better titles and descriptions.
+
+### Report D: Article Optimization Report
+
+Provide URL-by-URL recommendations and proposed metadata.
+
+### Report E: Internal Linking Report
+
+Show source article, destination article, suggested anchor text, and insertion location.
+
+### Report F: Keyword Cannibalization Report
+
+Identify competing pages and recommend appropriate corrections.
+
+### Report G: Content Gap and Editorial Calendar
+
+Provide a prioritized list of new articles.
+
+### Report H: Income and Monetization Opportunity Report
+
+Identify commercially valuable keywords and legitimate monetization opportunities, with evidence and limitations.
+
+### Report I: Backlink and Authority Report
+
+Analyze available internal and external link data.
+
+### Report J: SEO Growth Dashboard
+
+Track historical clicks, impressions, CTR, average position, and optimization progress.
+
+## 17. Final Deliverables
+
+Create a dedicated directory:
+
+SEO_GROWTH/
+
+Save the following:
+
+1. Executive_SEO_Report.md
+2. Search_Performance.xlsx
+3. Keyword_Opportunity_Report.xlsx
+4. Money_Keywords_and_Monetization.xlsx
+5. Article_Optimization_Report.xlsx
+6. Internal_Linking_Strategy.xlsx
+7. Keyword_Cannibalization_Report.xlsx
+8. Content_Gap_and_Editorial_Calendar.xlsx
+9. Backlink_Analysis.xlsx
+10. Optimization_Change_Log.xlsx
+11. Monthly_SEO_Growth_Report.md
+
+Use charts where they make historical performance easier to understand.
+
+## 18. Final Working Principles
+
+- Use actual Google Search Console data.
+- Do not invent search volumes or rankings.
+- Distinguish measured data from estimates.
+- Prioritize existing articles before unnecessarily creating new ones.
+- Prioritize opportunities with genuine search demand.
+- Do not keyword-stuff.
+- Do not create artificial backlinks.
+- Do not rewrite well-performing articles without a clear reason.
+- Do not sacrifice scientific accuracy for SEO.
+- Do not publish changes without approval.
+- Preserve the website's existing URL structure.
+
+**Final objective:** Build Unitib.com into a trusted, comprehensive, research-oriented online reference for Unani medicine, Ayurveda, traditional herbal medicine, medicinal plants, and modern scientific herbal research, while steadily increasing relevant organic traffic and sustainable monetization opportunities.

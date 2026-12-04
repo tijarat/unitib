@@ -1,0 +1,94 @@
+# Master Classical and Reference Medical Books Catalog (The 55 Canonical Works)
+# پروجیکٹ: یونٹ بی (UniTib.com) — مفرداتِ نباتیہ تحقیقی مونوگراف سلسلہ
+# استعمال: سیکشن 9 (تاریخی مراجع) اور سیکشن 3 (نباتاتی اعضاء) کے اصل نصوص و کتبی حوالہ جات کی تصدیق کے لیے مستند ماسٹر لسٹ
+# ہدایت: پرامپٹ (Prompt.txt) کے ذریعے کسی بھی جڑی بوٹی کی تحقیق کے وقت تمام 55 کتب کا باقاعدہ آڈٹ کیا جائے گا اور اس بوٹی کی موجودگی یا عدم موجودگی کی مستند تصدیق درج کی جائے گی۔
+
+================================================================================
+# زمرہ 9.1: طبِ یونانی کے مستند و بنیادی مراجع (Classical Unani Medical Literature — 23 کتب)
+================================================================================
+
+| شمار (ID) | کتاب کا نام (Book Name) | مصنف / مرتب (Author / Compiler) | دور و علاقہ (Period / Origin) | دائرۂ کار و نظامِ طب (System / Domain) |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | Al-Hawi fit-Tibb (الحاوی فی الطب) | Muhammad ibn Zakariya al-Razi (الرازی) | 925 CE | Classical Unani (طبِ یونانی) |
+| 2 | Al-Qanun fit-Tibb (Vol. 2: الادویۃ المفردۃ) | Ibn Sina / Avicenna (بو علی سینا) | 1025 CE | Classical Unani Canon |
+| 3 | Kamil al-Sina'ah al-Tibbiyyah / Tibb-e-Maliki (کامل الصناعۃ الطبیۃ / طبِ ملکی) | Ali ibn al-Abbas al-Majusi (علی بن عباس مجوسی) | 980 CE | Classical Unani Canon |
+| 4 | Kitab al-Saydanah fit-Tibb (کتاب الصیدنۃ فی الطب) | Abu Rayhan al-Biruni (البیرونی) | c. 1050 CE | Medieval Pharmacognosy & Etymology |
+| 5 | Hidayat al-Muta'allimin fi al-Tibb (ہدایۃ المتعلمین فی الطب) | Abu Bakr Akhawayni Bukhari (بخاری) | 10th century CE | Persian / Samanid-era Materia Medica |
+| 6 | Kitab al-Abniya an Haqaiq al-Adwiya (کتاب الابنیہ عن حقائق الادویہ) | Abu Mansur Muwaffaq Heravi (ہروی) | c. 980–990 CE | Oldest preserved Persian Materia Medica |
+| 7 | Al-Jami li-Mufradat al-Adwiya (الجامع لمفردات الادویۃ والاغذیۃ) | Ibn al-Baitar (ابن البیطار) | 1248 CE | Classical Unani / Pharmacognosy |
+| 8 | Zakhira-i Khwarazmshahi (ذخیرۂ خوارزم شاہی) | Ismail Jurjani (اسماعیل گرگانی) | c. 1110–1127 CE | Major Persian Medical Encyclopaedia |
+| 9 | Al-Aghraz al-Tibbiyya wa al-Mabahith al-Ala'iyya (الاغراض الطبیۃ) | Ismail Jurjani (اسماعیل گرگانی) | c. 1128–1136 CE | Persian / Khwarazmian Reference |
+| 10 | Tazkirat Uli al-Albab (تذکرۂ داؤد) | Dawood al-Antaki (داؤد انطاکی) | c. 1599 CE | Late Medieval Arab-Unani Compendium |
+| 11 | Alfaz al-Adwiya (الفاظ الادویہ) | Nur al-Din Muhammad Abdullah Shirazi | 1628–1629 CE | Persian / Mughal India Herbal Dictionary |
+| 12 | Tuhfat al-Mu’minin (تحفۃ المؤمنین) | Muhammad Mu’min Husayni (مومن تنکابنی) | c. 1669 CE | Classical Persian Materia Medica |
+| 13 | Tibb-e Akbari (طبِ اکبری) | Muhammad Akbar Arzani (ارزانی) | 1700–1701 CE | Indo-Persian / Mughal Unani Text |
+| 14 | Qarabadin-e Qadiri (قرابادینِ قادری) | Muhammad Akbar Arzani (ارزانی) | 1718 CE | Indo-Persian Compound Pharmacopoeia |
+| 15 | Makhzan al-Adviyah (مخزن الادویہ) | Muhammad Husayn Khan Aqili Shirazi | 1777 CE | Classical Persian/Urdu Master Work |
+| 16 | Taleef-e-Sharifi (تالیفِ شریفی — مع انگریزی ترجمہ The Taleef Shereef از George Playfair 1833ء) | Hakim Sharif Khan Dehlavi (حکیم شریف خان) | c. 1790 CE | Delhi School of Unani Medicine |
+| 17 | Kitab-i Amal al-Salihin (کتاب عمل الصالحین) | Salih ibn Salih Muhammad & Gul Muhammad | Printed 1898 CE | Afghanistan / Earliest Printed Materia Medica |
+| 18 | Khazain al-Adviya (خزائن الادویہ) | Hakim Najmul Ghani Rampuri (نجم الغنی) | 1928 | Master Urdu Unani Pharmacopoeia |
+| 19 | Kitab al-Adwiya / Makhzan al-Mufradat (مخزن المفردات) | Hakim Muhammad Kabiruddin (کبیر الدین) | 1951 | Modern Academic Urdu Unani Text |
+| 20 | Hamdard Pharmacopoeia of Eastern Medicine | Hakim Mohammed Said (حکیم محمد سعید) | 1969 | Modern Eastern Pharmacopoeia (ہمدرد) |
+| 21 | Unani Pharmacopoeia of India (UPI) | Government of India (AYUSH) | 2007 | Official Government Unani Standards |
+| 22 | Repertory of Drugs Used in Traditional Medicine of Afghanistan | C. Younos, J. Fleurentin, D. Notter et al. | 1987 CE | Afghan Ethnobotanical Research |
+| 23 | Adwiyah-shinas (ادویہ شناس) | Dr. Ali Husayn Warastah (ڈاکٹر علی حسین وارستہ) | 2019–2020 | Modern Afghanistan Herbal Compendium |
+
+================================================================================
+# زمرہ 9.2: کلاسیکی آیورویدک و ویدک متون (Classical Ayurvedic & Vedic Literature — 10 کتب)
+================================================================================
+
+| شمار (ID) | کتاب کا نام (Book Name) | مصنف / مرتب (Author / Compiler) | دور و علاقہ (Period / Origin) | دائرۂ کار و نظامِ طب (System / Domain) |
+| :---: | :--- | :--- | :--- | :--- |
+| 24 | Atharvaveda (Bhaishajya Suktas) (اتھرو وید) | Vedic Sages (Oral tradition) | c. 1200–1000 BCE | Ancient Vedic Herbalism |
+| 25 | Charaka Samhita (چرک سمہتا) | Acharya Charaka (مہارشی چرک) | c. 2nd century BCE | Classical Ayurveda Foundation |
+| 26 | Sushruta Samhita (سشروت سمہتا) | Acharya Sushruta (مہارشی سشروت) | c. 6th century BCE | Classical Ayurvedic Surgical & Herbal Text |
+| 27 | Bower Manuscript (Navanitaka / ناوَ نیتَکَ) | Buddhist Indian Physicians (Anonymous) | c. 4th–5th century CE | Ancient Buddhist / Indian Medicine |
+| 28 | Ashtanga Sangraha (اشٹانگ سنگرہ) | Vagbhata tradition | c. 5th–6th century CE | Classical Indian Ayurveda (Eight Branches) |
+| 29 | Ashtanga Hridayam (اشٹانگ ہردیم) | Vagbhata (واگبھٹ) | c. 7th century CE | Classical Ayurveda (آیوروید) |
+| 30 | Bhavaprakasha (Bhavaprakasha Nighantu) (بھاو پرکاش) | Bhavamishra (ب Usedھاومشر) | c. 16th century CE | Classical Ayurveda (Dravyaguna) |
+| 31 | Dravyaguna Vijnana (درویہ گن وگیان) | P.V. Sharma | 1978 | Modern Ayurvedic Pharmacology |
+| 32 | Ayurvedic Pharmacopoeia of India (API) | Government of India (AYUSH) | Modern official | Official Ayurvedic Standards |
+| 33 | The Complete Book of Ayurvedic Home Remedies | Vasant Lad | 1998 | Clinical Home Therapeutics (Ayurveda) |
+
+================================================================================
+# زمرہ 9.3: قدیم بین النہرین، مصری اور یونانی رومی مراجع (Ancient Mesopotamian, Egyptian & Greco-Roman Treatises — 7 کتب)
+================================================================================
+
+| شمار (ID) | کتاب کا نام (Book Name) | مصنف / مرتب (Author / Compiler) | دور و علاقہ (Period / Origin) | دائرۂ کار و نظامِ طب (System / Domain) |
+| :---: | :--- | :--- | :--- | :--- |
+| 34 | Nippur Medical Tablet (لوحِ طبِ نپور) | Sumerian Physicians (Anonymous) | c. 2100 BCE | Ancient Mesopotamian Herbal Tablets |
+| 35 | Ebers Papyrus (بردیہ ایبرز) | Egyptian Royal Scribes & Temple Physicians | c. 1550 BCE | Ancient Egyptian Medicine (مصرِ قدیم) |
+| 36 | Corpus Hippocraticum (مجموعہ بقراط) | Hippocrates (بقراط) and disciples | c. 5th–4th century BCE | Ancient Greek Medicine (طبِ یونان) |
+| 37 | Historia Plantarum (Enquiry into Plants) | Theophrastus (تھیوفراسٹس) | c. 300 BCE | Classical Botanical Science |
+| 38 | Rhizotomika (کتاب الجذور) | Diocles of Carystus | c. 4th century BCE | Early Greek Root-Cutters' Herbalism |
+| 39 | Illustrated Herbal (کتاب الاعشاب المصورہ) | Crateuas (کراتیوس) | c. 1st century BCE | Hellenistic Botanical Illustrations |
+| 40 | De Materia Medica (کتاب الحشائش) | Pedanius Dioscorides (دیسقوریدوس) | c. 50–70 CE | Ancient Greek & Mediterranean Herbalism |
+
+================================================================================
+# زمرہ 9.4: مشرقی ایشیائی اور روایتی چینی طب (East Asian & Traditional Chinese Medicine - TCM — 3 کتب)
+================================================================================
+
+| شمار (ID) | کتاب کا نام (Book Name) | مصنف / مرتب (Author / Compiler) | دور و علاقہ (Period / Origin) | دائرۂ کار و نظامِ طب (System / Domain) |
+| :---: | :--- | :--- | :--- | :--- |
+| 41 | Mawangdui Silk Texts (ماوانگ دوئی کے طبی طومار) | Han Dynasty Physicians | c. 168 BCE | Ancient Chinese Medicine (TCM) |
+| 42 | Shennong Ben Cao Jing (شین نونگ بین کاؤ چنگ) | Attributed to Emperor Shennong | c. 200 BCE–200 CE | Foundational Chinese Herbal Classic |
+| 43 | Ben Cao Gang Mu Shi Yi (本草綱目拾遺) | Zhao Xuemin (ژاؤ ژوئے من) | 1765 CE | Qing China Herbal Supplement |
+
+================================================================================
+# زمرہ 9.5: جدید نباتاتی، برصغیری و فارماکولوجیکل مراجع (Modern Subcontinental, Botanical & Pharmacognostical Compendia — 12 کتب)
+================================================================================
+
+| شمار (ID) | کتاب کا نام (Book Name) | مصنف / مرتب (Author / Compiler) | دور و علاقہ (Period / Origin) | دائرۂ کار و نظامِ طب (System / Domain) |
+| :---: | :--- | :--- | :--- | :--- |
+| 44 | Materia Medica of India and their Therapeutics | R.N. Khory | 1903 | Clinical Therapeutics & Materia Medica |
+| 45 | Indian Plants and Drugs | K.M. Nadkarni | 1908 | Therapeutic Reference Guide |
+| 46 | Indigenous Drugs of India | R.N. Chopra | 1933 | Indian Indigenous Pharmacology |
+| 47 | Indian Medicinal Plants | K.R. Kirtikar & B.D. Basu | 1935 | Classic Botanical Monograph Series |
+| 48 | The Wealth of India | CSIR | 1950–present | Definitive Scientific Encyclopedia |
+| 49 | Indian Materia Medica | K.M. Nadkarni | 1954 | Comprehensive Indian Herbalism |
+| 50 | A Review of Work on Indian Medicinal Plants | R.N. Chopra | 1955 | Modern Indian Pharmacognosy |
+| 51 | Glossary of Indian Medicinal Plants | Chopra, Nayar & Chopra | 1956 | Pharmacological Glossary |
+| 52 | Flora of Pakistan (فلورا آف پاکستان) | E. Nasir & S.I. Ali | 1970–present | Botanical Taxonomy |
+| 53 | Medicinal Plants of India | Satyavati, Raina & Sharma | 1976 | Modern Phytomedicine Review |
+| 54 | Compendium of Indian Medicinal Plants | Rastogi & Mehrotra | 1990–1998 | Phytochemistry & Modern Compilation |
+| 55 | Medicinal Plants of Bangladesh | A. Ghani | 1998 | Regional Ethnobotany & Chemistry |

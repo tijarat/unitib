@@ -1,0 +1,289 @@
+# Universal Master Monograph Blueprint (Standardized 20-Section Specification)
+# Project: UniTib.com Herbal Research Series (مفردات و ادویۂ نباتیہ مونوگراف سلسلہ)
+# Architecture: Standardized Evidence-Based Framework for ANY Herb / Botanical Species
+# Target: Authoritative Academic Resource (Urdu Monograph with Academic Precision & Latin Nomenclature)
+
+================================================================================
+SECTION 1: Introduction and Identification (تعارف اور نباتاتی شناخت) [LOCKED]
+================================================================================
+1.1 Common English Name & Primary Vernacular Names (عام انگریزی اور مروج نام)
+1.2 Introduction, Cultural and Historical Significance (تعارف، تمدنی اور تاریخی اہمیت)
+1.3 Botanical Identity and Accepted Scientific Name (مستند سائنسی نام بمعہ نامِ مصنف)
+1.4 Accepted Botanical Synonyms and Taxonomic History (مستند نباتاتی مترادفات)
+1.5 Plant Family, Genus, Species, and Variety (خاندان، جنس، نوع اور قسم)
+1.6 Plant Classification, Growth Habit, and Life Cycle (حیاتیاتی چکر اور نمو کی ہیئت)
+1.7 Distinguishing Botanical Characteristics (نباتاتی امتیازات و تشخیصی علامات)
+1.8 Natural Habitat, Native Geographical Range & Altitudinal Limits (قدرتی مسکن و بلندی)
+1.9 Botanical Photography and Scientific Illustrations (مستند نباتاتی تصاویر اور خاکے)
+
+================================================================================
+SECTION 2: Names in Different Languages (مختلف زبانوں میں مستند اسماء) [LOCKED]
+================================================================================
+[Format for each: Original Script | Transliteration | Etymological Meaning / Root]
+2.1 English (انگریزی)
+2.2 Urdu (اردو)
+2.3 Arabic (عربی)
+2.4 Persian (فارسی)
+2.5 Sanskrit (سنسکرت)
+2.6 Hindi (ہندی)
+2.7 Punjabi (پنجابی)
+2.8 Bengali (بنگالی)
+2.9 Sindhi (سندھی)
+2.10 Pashto (پشتو)
+2.11 Kashmiri (کشمیری)
+2.12 Gujarati (گجراتی)
+2.13 Marathi (مراٹھی)
+2.14 Tamil (تمل)
+2.15 Telugu (تیلگو)
+2.16 Malayalam (ملیالم)
+2.17 Kannada (کنڑ)
+2.18 Nepali (نیپالی)
+2.19 Sinhala (سنہالی)
+2.20 Chinese - TCM (چینی روایتی طب)
+2.21 Comparative Linguistic & Etymological Table (لسانی و اشتقاقی تقابلی جدول)
+
+================================================================================
+SECTION 3: Botanical Parts, Morphology & Master Phytochemistry [LOCKED]
+(نباتاتی اعضاء، مورفولوجی اور مکمل کیمیائی پروفائلز)
+================================================================================
+3.1 Master Phytochemical Overview Table Across Entire Plant (Alkaloids, Flavonoids, Phenolics, Terpenes, Volatile Oils, Glycosides, Tannins)
+[STANDARDIZED ALL-IN-ONE MATRIX ENFORCED FOR EACH MEDICINAL PLANT PART]:
+  Part A: Fruit & Seed (پھل اور بیج)
+  Part B: Leaves & Shoots (پتے اور کونپلیں)
+  Part C: Stem, Branches & Bark (تنا، شاخیں اور چھال)
+  Part D: Root & Rhizome (جڑ اور بیخ)
+  Part E: Flowers & Inflorescence (پھول اور شگوفے)
+  Part F: Resins, Exudates & Volatile Oils (رال، گوند، رطوبت اور کشیدہ تیل)
+[EACH PLANT PART MUST SYSTEMATICALLY COVER]:
+  1. طبعی ساخت و مورفولوجی (Physical Morphology & Macroscopic Features)
+  2. کیمیائی اجزاء کا تفصیلی جدول (Detailed Phytochemical Breakdown Table)
+  3. غذائی پروفائل فی 100 گرام (Nutritional Composition per 100g)
+  4. یونانی فلسفہ، مزاج، درجات و افعال (Unani: Mizaj, Innate Heat, Mufattih, Nafi-e-Khas, Musleh, Badal)
+  5. آیورویدک فلسفہ و دوشا حرکیات (Ayurveda: Rasa, Guna, Virya, Vipaka, Dosha Karma)
+  6. سدھا و لوک نقطۂ نظر (Siddha & Folk Perspective)
+  7. کتبِ قدیمہ کے اصل متون و مراجع (Verbatim Classical Citations with Book & Chapter)
+  8. روایتی و جدید معالجاتی استعمالات (Traditional & Clinical Indications)
+  9. مخصوص مقدارِ خوراک و طریقۂ استعمال (Specific Dosage & Route of Administration)
+  10. سائیڈ ایفیکٹس، زہریلا پن اور احتیاطی تدابیر (Adverse Effects, Toxicity & Precautions)
+  11. مستند نباتاتی تصویر (High-Resolution Botanical Image)
+
+================================================================================
+SECTION 4: Similar, Related Botanical Species & Distinction [LOCKED]
+(ہم شکل، مماثل و متصل نباتاتی انواع کا تقابلی جائزہ اور تفریق)
+================================================================================
+4.1 Systematic Comparison of Closely Related Species and Common Adulterants (قریبی متصل انواع اور ملاوٹوں کا جائزہ)
+4.2 Comprehensive Physical, Morphological & Sensory Distinction Table (طبعی و حسی تفریقی جدول)
+4.3 Key Chemical Biomarkers & Toxicological Discrepancies (کیمیائی بائیو مارکرز اور زہریلے اجزاء کا فرق)
+4.4 Laboratory & Field Identification Tests (لیبارٹری و فیلڈ تشخیصی ٹیسٹ: مائیکروسکوپی، کیمیائی ٹیسٹ، HPLC/GC-MS)
+4.5 Adulteration Risks, Commercial Vulnerabilities & Quality Standards (تجارتی ملاوٹ کے خطرات اور جانچ کے معیارات)
+
+================================================================================
+SECTION 5: Traditional Medicinal Properties & Systemic Philosophy [LOCKED]
+(روایتی طبی خواص اور نظاماتی فلسفہ)
+================================================================================
+5.1 Unani Medicine System (طبِ یونانی): مزاج (Mizaj & Degrees), افعال (Primary Actions), نفعِ خاص (Specific Action), اعضائے رئیسہ پر اثرات, مصلح (Corrective), بدل (Substitute)
+5.2 Ayurvedic Medicine System (آیوروید): رس (Rasa), گُن (Guna), ویریا (Virya), وپاک (Vipaka), پربھاو (Prabhava), دوشا اثرات (Vata/Pitta/Kapha), کلاسیکی گروہ (Gana/Varga)
+5.3 Siddha Medicine & Subcontinental Folk Traditions (طبِ سدھا اور علاقائی لوک روایات)
+5.4 Comparative Synthesis of Traditional Paradigms (روایتی نظام ہائے طب کا تقابلی نچوڑ)
+
+================================================================================
+SECTION 6: Evidence-Based Health Benefits & Therapeutic Applications [LOCKED]
+(شواہد پر مبنی طبی و معالجاتی فوائد)
+================================================================================
+[Each claimed benefit analyzed with 8 standardized parameters:
+ 1. Condition/Target | 2. Traditional Use | 3. Biological Mechanism | 4. Active Compounds | 
+ 5. Lab/Animal Studies | 6. Human Clinical Trials | 7. Strength of Evidence | 8. Limitations]
+6.1 Metabolic & Endocrine Health (میٹابولزم اور ذیابیطس ریسرچ)
+6.2 Cardiovascular & Circulatory Health (قلبی و عروقی تحفظ اور لپڈ پروفائل)
+6.3 Gastrointestinal & Digestive Health (ہاضمہ، معدہ اور السر پروٹیکشن)
+6.4 Antioxidant Capacity & Cellular Protection (مانع تکسید صلاحیت اور خلیاتی تحفظ)
+6.5 Anti-Inflammatory & Musculoskeletal Action (دافع سوزش صلاحیت اور جوڑوں کی صحت)
+6.6 Antimicrobial, Antifungal & Antiviral Activity (جراثیم کش، پھپھوندی کش اور اینٹی وائرل اثرات)
+6.7 Neuroprotective & Cognitive Function (اعصابی تحفظ اور دماغی صلاحیت)
+6.8 Organ-Specific Protection (Hepatoprotective, Nephroprotective, etc.) (جگر و گردوں کا تحفظ)
+6.9 Dermatological, Wound Healing & Topical Applications (جلدی امراض اور اندمالِ زخم)
+
+================================================================================
+SECTION 7: Modern Pharmacological & Laboratory Research [LOCKED]
+(جدید فارماکولوجیکل و لیبارٹری تحقیقات)
+================================================================================
+7.1 In Vitro Cellular Assays and Biochemical Mechanisms (ان ویٹرو لیبارٹری ماڈلز اور کیمیائی میکانزم)
+7.2 In Vivo Animal Pharmacological Models (حیواناتی ماڈلز اور مشاہدات)
+7.3 Pharmacological Assays Summary Table with Authors, Year, Journal & DOI (تحقیقاتی جدول مع مستند لنکس)
+
+================================================================================
+SECTION 8: Human Clinical Trials & Medical Journal Evidence [LOCKED]
+(انسانی کلینیکل ٹرائلز اور طبی جرائد کے شواہد)
+================================================================================
+8.1 Randomized Controlled Trials (RCTs) & Human Studies Audit (پیئر ریویوڈ انسانی ٹرائلز کا تجزیہ)
+8.2 Systematic Reviews and Meta-Analyses (سسٹمیٹک ریویوز اور میٹا اینالیسز)
+8.3 Comprehensive Clinical Trials Evidence Table (Title, Authors, Year, Journal, Sample Size, Design, Dosage, Duration, Results, Adverse Effects, DOI/URL)
+
+================================================================================
+SECTION 9: Historical References: Classical Medical Literature [LOCKED]
+(تاریخی مراجع اور کتبِ قدیمہ کے شواہد: تمام 55 کتب کے انفرادی نصوص و تراجم)
+================================================================================
+[MANDATORY EXHAUSTIVE CITATION & RESEARCH INTEGRITY ARCHITECTURE]:
+1. PERMANENT ELIMINATION OF SUMMARY TABLES: Section 9 must NOT contain any summary table.
+2. ZERO FABRICATION & EXCLUSION STANDARD: Where a plant is genuinely recorded, cite the exact verbatim text. Where a plant does NOT exist in an ancient or geographically isolated treatise (e.g. ancient Vedic texts, Pharaonic Egyptian papyri, or early BCE Indian Samhitas for post-Islamic exotic imports like Behman Safed), NEVER fabricate verses, shlokas, or generic quotes. Strictly provide an explicit **Scholarly Negative Exclusion Note (علمی نفی کی مدلل تصریح)** explaining the exact historical, botanical, and chronological reasons for its absence.
+3. FONT STANDARDS:
+   - Arabic & Persian Text: **Microsoft Uighur** font (`font-family: 'Microsoft Uighur', serif;` in HTML; size 18pt in DOCX).
+   - Urdu Text: **Jameel Noori Nastaleeq** font.
+   - English, Latin Botanical Names & Shlokas: **Calibri** font (`dir="ltr"`).
+4. BLOCKQUOTE STRUCTURE:
+   - Do NOT write labels like "اصل انگریزی متن:", "اصل عربی متن:", or "سلیس اردو ترجمہ:".
+   - Paragraph 1: Verbatim quotation in original language (or Scholarly Negative Exclusion Note).
+   - Paragraph 2: Fluent academic Urdu translation.
+   - (For books originally in Urdu: Provide ONLY one paragraph of text, followed by the reference).
+   - Terminating line: `<small>— مرجع: [کتاب، مصنف، باب، جلد، صفحہ وغیرہ]</small>`.
+5. ALL 55 CANONICAL WORKS INDIVIDUALLY HEADED (H4) ACROSS 5 SUBSECTIONS:
+   - 9.1 Classical Unani Medical Literature (طبِ یونانی کے مستند و بنیادی مراجع — 23 کتب: کتب 1 تا 23)
+   - 9.2 Classical Ayurvedic & Vedic Literature (کلاسیکی آیورویدک و ویدک متون — 10 کتب: کتب 24 تا 33)
+   - 9.3 Ancient Greco-Roman, Egyptian & Mesopotamian Treatises (قدیم یونانی، رومی، مصری و بین النہرین مراجع — 7 کتب: کتب 34 تا 40)
+   - 9.4 East Asian & Traditional Chinese Medicine - TCM (مشرقی ایشیائی و روایتی چینی کتب — 3 کتب: کتب 41 تا 43)
+   - 9.5 Modern Subcontinental, Botanical & Pharmacognostical Compendia (برصغیر و جدید نباتاتی مراجع — 12 کتب: کتب 44 تا 55)
+
+================================================================================
+SECTION 10: Civilizational History & International Trade [LOCKED]
+(تمدنی تاریخ، بین الاقوامی تجارت اور ثقافتی پس منظر)
+================================================================================
+10.1 Ancient Trade Routes and Cultural Origins (قدیم تجارتی راستے: شاہراہِ ریشم، مسالہ بحری راستے، قدیم تمدنوں میں قدر و قیمت)
+10.2 Classical Antiquity, Mediterranean, and Islamic Golden Age Trade (قدیم یونان، روم اور اسلامی دور کی بین الاقوامی تجارت)
+10.3 Age of Discovery, Colonial Monopoly, and Historical Global Commerce (قرونِ وسطیٰ اور نوآبادیاتی دور کی مسالہ تجارتی جنگیں)
+10.4 Modern Global Trade Architecture, GI Tags, and Current Industry Footprint (جدید عالمی مارکیٹ، جغرافیائی اشاریہ اور تمدنی اہمیت)
+
+================================================================================
+SECTION 11: Geographical Distribution & Agro-Climatic Requirements [LOCKED]
+(جغرافیائی تقسیم اور پیداواری خطہ جات)
+================================================================================
+11.1 Botanical Origin & Native Natural Habitat (اصل وطن اور قدرتی نمو کے خطے)
+11.2 Major Commercial Producing Countries and Provinces (عالمی پیداواری ممالک اور بڑے زرعی اضلاع)
+11.3 Agro-Climatic Parameters: Temperature, Rainfall, Soil pH, Elevation & Sunlight (موسمی و زرعی ضروریات)
+11.4 High-Resolution Phytogeographical Distribution Map (لازمی جغرافیائی نقشہ):
+    - Authentic real-world cartographic basemap (real coastlines, national borders; never crude abstract polygon shapes).
+    - Bilingual Urdu Nastaliq / English typography for all map labels, routes, titles, and legends. Pure English maps are strictly unacceptable.
+    - Visual markers for Core Origin, Secondary Littoral Range, and Ocean Drift Corridors.
+
+================================================================================
+SECTION 12: Cultivation, Harvesting & Post-Harvest Processing [LOCKED]
+(کاشت، فصل کی کٹائی اور زرعی پروسیسنگ)
+================================================================================
+12.1 Agricultural Propagation Methods (بیج، قلمیں، روٹ اسٹاک یا ٹشو کلچر)
+12.2 Field Preparation, Spacing, Irrigation, and Soil Management (زمین کی تیاری، باہمی فاصلہ اور آبپاشی)
+12.3 Crop Maintenance, Pruning/Coppicing, and Organic Pest Management (کانٹ چھانٹ اور فصل کی نگہداشت)
+12.4 Harvesting Stage Indicators & Traditional Collection Techniques (فصل کی کٹائی کے درست اوقات اور طریقے)
+12.5 Post-Harvest Processing: Curing, Drying, Moisture Control, Commercial Grading & Storage (پروسیسنگ، گریڈنگ اور ذخیرہ اندوزی)
+
+================================================================================
+SECTION 13: Traditional Compound Formulations & Preparations [LOCKED]
+(روایتی مرکبات و قرابادینی نسخہ جات)
+================================================================================
+13.1 Master Classical Unani Compound Formulations (جوارشات، معاجین، اطریفل، حبوب، کشتہ جات، روغن وغیرہ)
+13.2 Master Classical Ayurvedic Compound Formulations (چورن، وٹی، آسو، ارشٹ، گھرت، تیل، رسائن وغیرہ)
+13.3 Standardized Polyherbal Formulations Table (Formula Name, System, Ingredients, Target Indication, Administration, Classical Source)
+
+================================================================================
+SECTION 14: Standardized Dosage, Administration & Bioavailability [LOCKED]
+(مقدارِ خوراک، طریقۂ استعمال اور حیاتیاتی دستیابی)
+================================================================================
+14.1 Documented Traditional Dosage Ranges Across Different Forms (سفوف، جوشاندہ، خیساندہ، کشیدہ عرق، روغن)
+14.2 Evidence-Based Modern Clinical Dosages and Extract Strengths (سائنسی و کلینیکل مقدارِ خوراک)
+14.3 Routes of Administration and Optimal Timing (طریقۂ استعمال اور اوقات)
+14.4 Pharmacokinetics, Metabolism, Bioavailability & Absorption Enhancers (جذب، تحول، اخراج اور حیاتیاتی دستیابی)
+
+================================================================================
+SECTION 15: Side Effects, Toxicity, Contraindications & Safety [LOCKED]
+(سائیڈ ایفیکٹس، زہریلا پن اور احتیاطی تدابیر)
+================================================================================
+15.1 Toxicological Evaluation: Acute/Subchronic Toxicity & LD50 Data (زہریلے پن کی سائنسی حدود)
+15.2 Known Adverse Events, Allergic Manifestations & Overdose Risks (منفی اثرات اور الرجی کی علامات)
+15.3 Absolute and Relative Contraindications (کن امراض اور حالتوں میں استعمال ممنوع ہے)
+15.4 Safety in Special Populations: Pregnancy, Lactation, Pediatric & Geriatric (حمل، رضاعت، بچوں اور بوڑھوں میں احتیاط)
+15.5 Clinically Relevant Herb-Drug Interactions (ایلوپیتھک ادویات کے ساتھ تداخلات: شوگر، بلڈ پریشر، خون پتلا کرنے والی ادویات)
+
+================================================================================
+SECTION 16: Nutritional Value & Food Applications [LOCKED]
+(غذائی اہمیت، کیمیائی تجزیہ اور غذائی استعمالات)
+================================================================================
+16.1 Comprehensive Standardized Nutritional Profile per 100g (کیلوریز، پروٹین، چکنائی، کاربوہائیڈریٹس، فائبر)
+16.2 Essential Vitamins, Minerals, and Trace Elements Table (وٹامنز اور معدنیات کا تفصیلی جدول)
+16.3 Culinary Traditions and Gastronomic Usage (باورچی خانہ، مسالہ جات اور روایتی کھانوں میں استعمال)
+16.4 Functional Food, Nutraceutical, and Natural Food Preservation Roles (غذائی ادویات اور فوڈ پرزرویشن)
+
+================================================================================
+SECTION 17: Commercial Importance, Global Trade & Market Economics [LOCKED]
+(تجارتی اہمیت، معیشت اور عالمی مارکیٹ)
+================================================================================
+17.1 Global Market Dynamics, Market Valuation, and Growth Forecasts (عالمی منڈی کا حجم اور طلب)
+17.2 Primary Global Exporting and Consuming Countries (بڑے برآمد کنندگان اور خریدار ممالک)
+17.3 Commodity Pricing, Quality Tier Valuation, and Commercial By-Products (قیمتوں کے اتار چڑھاؤ اور اقسام کا تقابل)
+17.4 Agricultural Economics and Impact on Smallholder Farming Communities (کسانوں اور کاشتکاروں کی معاشی حالت)
+
+================================================================================
+SECTION 18: Frequently Asked Questions - FAQs [LOCKED]
+(عام پوچھے جانے والے سوالات اور مدلل سائنسی جوابات)
+================================================================================
+18.1 10–15 Rigorous Evidence-Based Patient & Consumer Questions & Answers (عوامی و طبی سوالات کے مدلل جوابات: شناخت، استعمال، شوگر، جگر، دل، وزن میں کمی، حاملہ خواتین کے لیے حفاظت، ایلوپیتھک ادویات کے ساتھ بیک وقت استعمال)
+
+================================================================================
+SECTION 19: Research Conclusions & Scientific Recommendations [LOCKED]
+(نتائجِ تحقیق اور علمی سفارشات)
+================================================================================
+19.1 Synthesis of Ancient Empirical Wisdom and Modern Biomedical Science (قدیم حکمت اور جدید سائنس کی ہم آہنگی)
+19.2 Clinical Safety Thresholds and Practical Recommendations (طبی حفاظت کے رہنما اصول)
+19.3 Critical Research Gaps and Priorities for Future Clinical Investigations (مستقبل کے تحقیقی خلا اور نئے سائنسی محاذ)
+
+================================================================================
+SECTION 20: Consolidated Academic Bibliography & References [LOCKED]
+(جامع کتابیات، مراجع و مصادر)
+================================================================================
+20.1 Classical Unani Medical Literature References (مستند کتبِ طبِ یونانی)
+20.2 Classical Ayurvedic Literature References (مستند کلاسیکی کتبِ آیوروید)
+20.3 Classical Siddha, Chinese (TCM) & Regional Ethnobotanical Literature (سدھا، چینی اور علاقائی کتب)
+20.4 Modern Peer-Reviewed Pharmacological & Biomedical Journals (جدید سائنسی جرائد مع DOIs/URLs)
+20.5 Human Clinical Trials, Systematic Reviews & Meta-Analyses (کلینیکل ٹرائلز مع لنکس)
+20.6 Official Botanical Floras, Government Pharmacopoeias & Quality Formularies (آفیشل فارماکوپیاز: API, UPI, WHO)
+20.7 Agricultural, Economic & International Commodity Databases (زرعی و تجارتی ادارے)
+20.8 Official Nutritional Databases (USDA FoodData Central / Regional Nutritional Standards)
+
+================================================================================
+# CANONICAL TYPOGRAPHY, FORMATTING & LINE-SPACING STANDARD [LOCKED]
+# لازمی ادارتی اصول برائے ٹائپوگرافی، فارمیٹنگ اور سنگل لائن سپیسنگ
+================================================================================
+1. TEXT DIRECTION & ALIGNMENT (متن کا رخ اور الائنمنٹ):
+   - All Urdu Text: Strict Right-to-Left (`dir="rtl"` in HTML, `<w:bidi/>` in DOCX).
+   - Main Title Heading: Center (`text-align: center;` in HTML, `w:jc w:val="center"` in DOCX).
+   - Main Section Headings (H2): Strictly Right-Aligned (`text-align: right;` in HTML, `w:jc w:val="right"` in DOCX).
+   - Subsection Headings (H3 & H4): Strictly Right-Aligned (`text-align: right;` in HTML, `w:jc w:val="right"` in DOCX). Never center or justify headings.
+   - Section 18 FAQ Question Headings (H3 & Containers): Strictly Right-Aligned (`text-align: right;` in HTML, `w:jc w:val="right"` in DOCX).
+   - Running Header (Pages 2+): Balanced two-sided split header: Far Left = `UniTib.Com` (Calibri 10pt bold, color `#2E7D32`), Far Right = `[Herb Urdu Name] ([Herb Latin Name])` (Jameel Noori Nastaleeq 12pt bold, color `#1B5E20`), separated with bottom emerald border (`#2E7D32`). Never center.
+   - Running Footer (Pages 2+): Balanced two-sided split footer: Far Right = Page number `صفحہ [Page Number]` (Jameel Noori Nastaleeq / Calibri, `w:jc w:val="right"`), Far Left = `UniTib.com — مفرداتِ نباتیہ تحقیقی سیریز` (Calibri / Nastaleeq 9.5pt, color `#666666`, left-aligned).
+   - Fonts Standard: Microsoft Uighur for Arabic & Persian quotes; Jameel Noori Nastaleeq for Urdu; Calibri for English / Latin botanical nomenclature.
+   - Body Paragraphs: Justified (`text-align: justify; text-justify: inter-word;` in HTML, `w:jc w:val="both"` in DOCX).
+   - Bullets / List items: Justified (`text-align: justify;` in HTML, `w:jc w:val="both"` in DOCX).
+   - Table Text Cells: Urdu text cells right-aligned / justified (`text-align: right;` / `dir="rtl"`), English text / botanical binomials left-aligned (`text-align: left;` / `dir="ltr"`). Headers centered or right-aligned.
+
+2. STRICT SINGLE LINE SPACING WITHIN PARAGRAPHS (عبارت کے اندر سنگل لائن سپیسنگ):
+   - Every paragraph, bullet list item, table cell, and blockquote MUST maintain strict single line spacing.
+   - Word Document (DOCX): `w:line="240"` with `w:lineRule="auto"` (Exact Word Single Spacing). Double line spacing (`w:line="480"`) or 1.5 line spacing (`w:line="360"`) is STRICTLY PROHIBITED.
+   - HTML / Web Output: CSS `line-height: 1.5;` (The typographic single line spacing standard for Urdu Nastaliq script). Never set `line-height: 2.0` or higher.
+
+3. COMPACT SINGLE-GAP SPACING BETWEEN PARAGRAPHS (پیراگراف کے مابین سنگل وقفہ):
+   - Word Document (DOCX): `space_before = 0 pt` (`w:before="0"`), `space_after = 4 pt` (`w:after="80"`).
+   - HTML / Web Output: `margin-bottom: 10px; margin-top: 0;`.
+
+4. HEADING HIERARCHY & SPACING (سرخیوں کی متناسب سپیسنگ):
+   - H2: `space_before = 14 pt`, `space_after = 4 pt`, `line_spacing = 240 dxa` (Single), `keep_with_next = True`, `alignment = right`.
+   - H3: `space_before = 10 pt`, `space_after = 3 pt`, `line_spacing = 240 dxa` (Single), `keep_with_next = True`, `alignment = right`.
+   - H4: `space_before = 8 pt`, `space_after = 2 pt`, `line_spacing = 240 dxa` (Single), `keep_with_next = True`, `alignment = right`.
+
+5. LISTS, BLOCKQUOTES & TABLES (فہرست، اقتباسات اور جداول کی فارمیٹنگ):
+   - List Items (`<li>`): `space_before = 0 pt`, `space_after = 2 pt`, single line spacing (`240 dxa`), `alignment = both` (Justified).
+   - Blockquotes: Right green border (`#1B5E20`), soft background (`#F4F9F4`), `space_before = 3 pt`, `space_after = 4 pt`, single line spacing (`240 dxa`), `alignment = both` (Justified).
+   - Tables: Dark emerald header (`#1B5E20`), white text, alternating row shading (`#F9FCF9`), single line spacing inside all cells (`240 dxa`, `before=0`, `after=0`).
+
+================================================================================
+# MANDATORY IMAGE AUDIT GATE [LOCKED]
+# لازمی تصویری آڈٹ گیٹ
+================================================================================
+MANDATORY IMAGE AUDIT GATE: Before generating or compiling any herb monograph, the agent/compiler MUST physically save real botanical image files in `media/` for every active part in Section 3 (Seeds, Leaves, Bark, Root, Flowers/Pods) and the Section 11 map. Any compilation without physical image files and `<figure><img src="...">` tags is an automatic validation failure.

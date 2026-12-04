@@ -1,0 +1,57 @@
+================================================================================
+UniTib.com — Media Plan & Visual Assets Blueprint (Informational Monograph)
+موضوع: تحجر المفاصل (Tahajjur al-Mafasil — Joint Stiffening, Ankylosis & Osteoarthritis)
+فولڈر: BIYAZ\تحجر المفاصل-2612021912\images\
+تاریخ: 2 دسمبر 2026ء
+================================================================================
+
+IMAGE 1: HERO IMAGE (مرکزی تعلیمی و طبی خاکہ)
+--------------------------------------------------------------------------------
+- فائل کا نام: hero_tahajjur_mafasil_overview.jpg
+- مقصد: صحت مند مفصل (Synovial Joint) بمقابلہ تحجر المفاصل (خشک و سخت جوڑ، آوسٹیو فائٹس اور کرکری ہڈی کا کٹاؤ) اور روایتی نباتات کا علمی خاکہ۔
+- پرامپٹ (Prompt):
+  "Generate a dignified, ultra-sharp 3D biomedical editorial illustration suitable for a medical journal cover representing joint stiffening and osteoarthritis/ankylosis (Tahajjur al-Mafasil). Composition: Split anatomical view of a human knee joint—showing smooth translucent blue-cyan articular cartilage and healthy synovial fluid on one side, transitioning into eroded, desiccated cartilage, bony osteophyte spurs, and calcified joint stiffening on the other side, subtly framed with refined botanical silhouettes of turmeric, frankincense resin, and colchicum. Deep navy and slate medical studio background, clean lighting, 8k resolution, strictly NO text or distorted labels."
+- متبادل متن (Alt Text): تحجر المفاصل: صحت مند جوڑ اور خشک و سخت مفصل کا 3D طبی تشریحی خاکہ مع نباتاتی ادویہ
+- اردو کیپشن (Caption): تحجر المفاصل کا تقابلی جائزہ: صحت مند جوڑ (رطوبتِ زلالی اور سالم غضروف) بمقابلہ متاثرہ سخت جوڑ (غضروفی کٹاؤ، استخوانی زایدے/Osteophytes اور مفاصل کی جامدیت)۔
+- تجویز کردہ مقام: مقالے کے آغاز میں (تعارف سے قبل)۔
+
+--------------------------------------------------------------------------------
+IMAGE 2: RADIOLOGICAL & ANATOMICAL DEGENERATION STAGES (اسکین و تشریحی مراحل)
+--------------------------------------------------------------------------------
+- فائل کا نام: joint_scan_xray_mri_comparison.jpg
+- مقصد: ایکسرے اور ایم آر آئی اسکینز میں نظر آنے والے جوڑوں کے بگاڑ کے تین مراحل (نارمل جوائنٹ اسپیس ➔ تنگ خلا و ہڈی کے زایدے ➔ مکمل تحجر/Ankylosis) کی وضاحت۔
+- پرامپٹ (Prompt):
+  "Generate a clean, high-precision 3D biomedical textbook illustration showing the progressive stages of joint degeneration and ankylosis (Tahajjur al-Mafasil) as seen on radiological imaging. Composition: Three side-by-side clean anatomical cross-sections of a human knee joint on a neutral dark-slate clinical background: Left: Healthy joint with wide joint space, smooth blue-white cartilage, and clear synovial fluid. Center: Moderate-to-severe osteoarthritis with narrowed joint space, rough eroded cartilage, subchondral bone sclerosis, and marginal osteophytes. Right: Severe ankylosis with obliterated joint space, dense fibrous/bony bridging, and calcified capsule. Medical textbook quality, sharp 8k rendering, strictly NO text."
+- متبادل متن (Alt Text): ایکسرے اور ایم آر آئی اسکین میں تحجر المفاصل کے تدریجی مراحل کا 3D تشریحی موازنہ
+- اردو کیپشن (Caption): ریڈیولوجیکل و تشریحی ارتقاء: نارمل مفصلی خلا (بائیں)، درمیانی تا شدید آوسٹیو آرتھرائٹس مع آوسٹیو فائٹس (درمیان)، اور مکمل تحجر المفاصل / اینکائیلوسس (دائیں)۔
+- تجویز کردہ مقام: "تشخیص، اسکین ڈیٹا (X-Ray, MRI, CT, Ultrasound) اور لیبارٹری ٹیسٹ" کے عنوان کے تحت۔
+
+--------------------------------------------------------------------------------
+IMAGE 3: KELLGREN-LAWRENCE SCAN GRADING INFOGRAPHIC (اسکین گریڈنگ چارٹ)
+--------------------------------------------------------------------------------
+- فائل کا نام: kellgren_lawrence_scan_infographic.png
+- مقصد: کیلگرین-لارنس (Kellgren-Lawrence) گریڈ 0 تا 4 کے ایکسرے/ایم آر آئی نتائج اور طب یونانی کے درجاتِ مرض (برودت و رطوبت تا یبوست و تحجر) کا تقابلی چارٹ۔
+- متبادل متن (Alt Text): کیلگرین لارنس ریڈیولوجیکل گریڈنگ اسکیل (گریڈ 0 تا 4) اور طبِ یونانی پیتھالوجی کی مطابقت
+- اردو کیپشن (Caption): کیلگرین-لارنس (KL) ریڈیولوجیکل گریڈنگ اسکیل (X-Ray و MRI نتائج) اور طبِ یونانی میں سوء مزاجِ بارد رطب سے تحجر المفاصل تک کا علمی ربط۔
+- تجویز کردہ مقام: "ریڈیولوجیکل گریڈنگ اور اسکین ڈیٹا کا تجزیہ" کے تحت۔
+
+--------------------------------------------------------------------------------
+IMAGE 4: TEMPERAMENT & TRIDOSHA MATRIX (مزاج اور تریدوشا کا تعلق)
+--------------------------------------------------------------------------------
+- فائل کا نام: temperament_tridosha_joint_relation.png
+- مقصد: نظریہ کیفیات (سرد خشک سوداوی، سرد تر بلغمی، گرم خشک صفراوی)، قانون مفرد اعضاء اور آیورویدک تریدوشا (وات، پِت، کَف، آم) کا تحجر المفاصل اور اسکین نتائج سے گہرا تعلق واضح کرنا۔
+- متبادل متن (Alt Text): مزاج، قانون مفرد اعضاء اور آیورویدک تریدوشا کا تحجر المفاصل سے تعلق کا چارٹ
+- اردو کیپشن (Caption): مزاجی و اخلاطی محاکمہ: بارد یابس (سوداوی/وات)، بارد رطب (بلغمی/آم وات) اور حار یابس (صفراوی/وات رکت) کا تحجر المفاصل اور اسکین فائنڈنگز سے باہمی تعلق۔
+- تجویز کردہ مقام: "مزاج (Temperament) اور تحجر المفاصل کا باہمی تعلق" کے عنوان کے تحت۔
+
+--------------------------------------------------------------------------------
+IMAGE 5: UNANI & AYURVEDIC PHARMACOPOEIA (یونانی و آیورویدک ادویات)
+--------------------------------------------------------------------------------
+- فائل کا نام: unani_ayurvedic_joint_herbs.jpg
+- مقصد: تحجر المفاصل کے علاج میں مستعمل یونانی و آیورویدک مفردات و مرکبات (سورنجان شیریں، کندر/شلاکی، مقل/گوگل، اسگند ناگوری، ہلدی، سونٹھ اور روغنِ سورنجان) کی بصری پیشکش۔
+- پرامپٹ (Prompt):
+  "Generate an ultra high-quality realistic apothecary studio photograph of classical Unani and Ayurvedic herbs used for joint stiffness and osteoarthritis. Composition: Dark walnut and slate surface with traditional brass mortar and pestle, an amber glass apothecary bottle of herbal massage oil, and clean porcelain bowls holding dried Suranjan corms, golden Boswellia/Kundur frankincense tears, Guggulu/Muqil resin, Ashwagandha roots, dried ginger, and turmeric rhizomes. Warm dramatic studio lighting, sharp focus, 8k resolution, strictly NO text."
+- متبادل متن (Alt Text): تحجر المفاصل کے لیے طبِ یونانی اور آیوروید کی مستند جڑی بوٹیاں اور روغنیات
+- اردو کیپشن (Caption): طبِ یونانی اور آیوروید کی مستند مفرد و مرکب ادویات: سورنجانِ شیریں، کندر (شلاکی)، مقل (گوگل)، اسگند ناگوری، زردچوبہ (ہلدی)، زنجبیل اور روغنِ سورنجان۔
+- تجویز کردہ مقام: "طبِ یونانی اور آیوروید میں مفردات و مرکبات" کے عنوان کے تحت۔
+================================================================================

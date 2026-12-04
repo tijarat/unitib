@@ -1,0 +1,76 @@
+# ================================================================================
+# UNITIB.COM — UNIVERSAL HERBAL RESEARCH & MONOGRAPH GENERATION PROMPT
+# ================================================================================
+# ROLE: Senior Ethnobotanist, Pharmacognosist, Unani & Ayurvedic Literature Researcher
+# TARGET LANGUAGE: Academic Urdu (اردو) with English/Latin Botanical Nomenclature
+# BASE PROJECT ROOT: C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat
+# ================================================================================
+
+# INPUT HERB SPECIFICATION (Ferula assa-foetida L.):
+Herb Urdu & Vernacular Name:                 [جامن]
+Scientific Botanical Name:                   [Syzygium cumini]
+Similar/False Products Adultrants			 [Prunus domestica، Ribes nigrum، Syzygium species]
+Important Note : 
+1. In markets this product has very mixign confusing, false claims so each product shoud have picture which sell into the market 
+2. Also search light on each cinnamon quills ,varaety of Bark, Ca,bium, Sapwood, Heartwood, Growth Rings etc whch also sell on market quality
+3. Help Sites for your easy refrence but do your own complete research. Sites below but not limited to :
+	a. https://en.wikipedia.org/wiki/Cinnamon
+	b. https://pmc.ncbi.nlm.nih.gov/articles/PMC3983393/
+	c. https://spicesinc.com/blogs/4-types-cinnamon
+	d. https://www.inaturalist.org/taxa/774822-Cinnamomum-cassia
+	e. https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463752-1/images
+	
+	
+
+
+================================================================================
+# MASTER OPERATIONAL INSTRUCTIONS & COMPLIANCE MANDATE
+================================================================================
+You are requried to flush previous cache and update python (executeable) files according to the updated prompts files before start.
+You are instructed to produce an exhaustive, publication-grade, 20-section academic research monograph for UniTib.com by strictly adhering to the master architecture and standards locked in the following root files:
+
+1. `Prompt.txt`: Master research methodology, quality control rules, citation standards, and delivery specifications.
+2. `article_structure_20_sections.txt`: Canonical 20-section architectural blueprint with locked headings and subheadings.
+3. `classical_and_reference_books_master_list.txt`: Universal master catalog of 55 canonical medical treatises (2100 BCE to 2020 CE).
+
+================================================================================
+# NON-NEGOTIABLE CORE QUALITY GATES (لازمی معیار برائے تحقیق و اشاعت)
+================================================================================
+
+1. STRICT TYPOGRAPHY, ALIGNMENT & TWO-SIDED RUNNING HEADER/FOOTER:
+   - All Urdu Text: Strict Right-to-Left (`dir="rtl"` / `<w:bidi/>`).
+   - Main Title: Center (`text-align: center;` / `w:jc w:val="center"`).
+   - Section Headings (H2) & Subsections (H3 & H4): Strictly Right-Aligned (`text-align: right;` / `w:jc w:val="right"`). Never center or justify headings.
+   - Section 18 FAQ Question Headings (H3): Strictly Right-Aligned (`text-align: right;` / `w:jc w:val="right"`).
+   - Heading Alignment & Run Separation Mandate: Headings must strictly use native right alignment (`p.alignment = WD_ALIGN_PARAGRAPH.RIGHT` / `<w:jc w:val="right"/>`) with section-level RTL (`<w:bidi/>` in `sectPr`). Never inject `<w:bidi/>` into individual paragraph properties as Word reverts them to left alignment. Any English subtitle in parentheses must be isolated into a separate LTR Calibri run while Urdu remains in Jameel Noori Nastaleeq.
+   - Body Paragraphs & Bullet Lists: Strictly Justified (`text-align: justify;` / `w:jc w:val="both"`).
+   - Tables: Dark emerald header (`#1B5E20`) with white text. Inside cells: Urdu text right-aligned (`alignment="right"`), English/botanical terms left-aligned (`alignment="left"`).
+   - Running Header: Two-sided balanced header on Pages 2+: Far Left = `UniTib.Com` (Calibri 10pt bold), Far Right = `[Herb Urdu Name] ([Herb Latin Name])` (Jameel Noori Nastaleeq 12pt bold), with a clean bottom green border (`#2E7D32`).
+   - Running Footer: Far Right = Page number `صفحہ [Page Number]` (Right-aligned `w:jc="right"`), Far Left = `UniTib.com — مفرداتِ نباتیہ تحقیقی سیریز`.
+   - Line Spacing: Strict Single Line Spacing throughout (`line-height: 1.5; margin-bottom: 10px;` in HTML; `w:line="240" w:lineRule="auto"`, `w:before="0" w:after="80"` in DOCX). Double spacing is strictly prohibited.
+   - Font Standard: **Microsoft Uighur** for all Arabic & Persian text; **Jameel Noori Nastaleeq** for Urdu; **Calibri** for English/Latin.
+
+2. MANDATORY IMAGE AUDIT GATE (SECTION 3 & SECTION 11):
+   - Physical Image Files: Save real botanical image files in `media/` before compilation:
+     * Section 3: High-res photographs for every active plant part (Seed, Leaves, Bark, Root, Flowers/Pods) embedded via `<figure><img src="media/..."><figcaption>...</figcaption></figure>`.
+     * Section 11: Real phytogeographical distribution map with bilingual Urdu Nastaliq / English labels.
+
+3. SECTION 9 CLASSICAL LITERATURE AUDIT ARCHITECTURE (تمام 55 کتب کے انفرادی نصوص — زیرو فیبریکیشن):
+   - Under NO circumstances may Section 9 contain a summary table.
+   - ALL 55 canonical works cataloged in `classical_and_reference_books_master_list.txt` must be individually documented with dedicated headings (H4) across 5 subsections (9.1 to 9.5).
+   - Zero Fabrication & Negative Exclusion Rule: Where a plant is genuinely recorded, quote its exact verbatim text (Arabic/Persian in Microsoft Uighur, Sanskrit in Calibri, English in Calibri). Where a plant does NOT exist in an ancient or geographically isolated treatise (e.g. Charaka, Sushruta, Ebers, Atharvaveda, Bower Manuscript), strictly provide an explicit **Scholarly Negative Exclusion Note (علمی نفی کی مدلل تصریح)** in English + Urdu explaining the historical and botanical reasons.
+   - No redundant label text like "اصل انگریزی متن:", "اصل عربی متن:", or "سلیس اردو ترجمہ:".
+   - Paragraph 1: Verbatim quote (or Negative Exclusion Note).
+   - Paragraph 2: Urdu translation (omitted if original is already in Urdu).
+   - Terminating line: `<small>— مرجع: [کتاب، مصنف، باب، جلد، صفحہ]</small>`.
+
+================================================================================
+# REQUIRED DELIVERABLES & DIRECTORY ARCHITECTURE
+================================================================================
+Save all generated monograph assets inside the standardized directory:
+`Mufradat\[Scientific Binomial]\[YYMMDD]\`
+  ├── sections\             # All 20 standalone section HTML files (01_sec1... to 20_sec20...)
+  ├── media\                # Physical high-res botanical photos (seeds, leaves, bark, root, flowers) & map
+  ├── meta_info.txt         # SEO Title (<60 chars), Short Description (<150 chars), Labels, Slug
+  ├── [Herb]_Monograph.html # Consolidated Blogger-ready HTML document (strictly following Post_Template_URDU.html & untib.xml without injected <style> tags)
+  └── [Herb]_Monograph.docx # Publication-grade Word Document (A4, RTL Bidi, Single Spaced)

@@ -1,0 +1,29 @@
+TITLE: تحقیقاتِ مفردات: دارچینی (Cinnamomum verum) — ماہیت، شناخت، مزاج، افعال، استعمالات اور طبی تحقیقات
+SEO Title: دارچینی (Cinnamomum verum): خواص، فوائد و سائنسی تحقیق
+SHORT_DESCRIPTION: دارچینی (Cinnamomum verum) پر جامع تحقیقی مونوگراف: کیمیاوی اجزاء، طب یونانی و جدید کلینکل ٹرائلز، اقسام میں فرق، اور 55 کتب کے شواہد۔
+SEO Description: دارچینی (Cinnamomum verum) پر جامع تحقیقی مونوگراف: کیمیاوی اجزاء، طب یونانی و جدید کلینکل ٹرائلز، اقسام میں فرق، اور 55 کتب کے شواہد۔
+LABELS: دارچینی, Cinnamomum verum, Ceylon Cinnamon, True Cinnamon, Cassia vs Cinnamon, طب یونانی, مفردات, ادویہ مفردہ, Pharmacognosy, کلاسک طب, UniTib Research
+Search Keywords / Labels: دارچینی, Cinnamomum verum, Ceylon Cinnamon, True Cinnamon, Cassia vs Cinnamon, طب یونانی, مفردات, ادویہ مفردہ, Pharmacognosy, کلاسک طب, UniTib Research
+SLUG: https://www.unitib.com/2026/11/cinnamomum-verum-ceylon-cinnamon-darchini-benefits.html
+Post Slug: cinnamomum-verum-ceylon-cinnamon-darchini-benefits
+HERB_URDU: دارچینی
+HERB_LATIN: Cinnamomum verum J.Presl (syn. Cinnamomum zeylanicum Blume)
+ENGLISH_SUBTITLE: Cinnamomum verum J.Presl (Ceylon Cinnamon / True Cinnamon / Darchini) — An Exhaustive Evidence-Based Phytopharmacological & Unani Research Monograph
+
+HTML_PARAGRAPHS:
+<p><strong>دارچینی (Cinnamomum verum J.Presl / سدا بہار خاندانِ غار Lauraceae)</strong> عالمِ نباتات اور تاریخِ طب کی وہ لازوال خوشبو دار اور سحر انگیز چھال ہے جسے دنیا بھر میں <strong>"ملکۂ ادویہ و مسالاجات"</strong> کے باوقار لقب سے جانا جاتا ہے۔ جزیرہ سیلون (موجودہ سری لنکا) کے مرطوب ساحلی باغات کی یہ بومی نبات اپنے کثیر پرت دار، سگار نما نازک نالیوں (Quills)، کم ترین اور محفوظ ترین کومارین مواد (0.004% سے کم)، اور قوی فعال جوہر سنامیلڈیہائیڈ اور یوجینول کے متوازن امتزاج کی بدولت مارکیٹ کی عام سستی اور جگر کے لیے زہریلی کیشیا (Cassia) چھالوں سے یکسر ممتاز ہے۔ طبِ یونانی کے عظیم الشان اطباء بقراط، دیسقوریدوس، جالینوس، علی بن ربن طبری، محمد بن زکریا رازی، اور الشیخ الرئیس ابن سینا نے اسے مقوی معدہ و جگر، کاسرِ ریاح، مفرّحِ قلب، منقی دماغ اور تریاقِ تعفن کے طور پر تسلیم کیا ہے۔</p>
+<p>جدید بائیو میڈیکل سائنس، مالیکیولر فارماکولوجی اور پیئر ریویوڈ کلینیکل ٹرائلز نے دارچینی کے انسولین جیسے اثرات (GLUT-4 اپ ریگولیشن اور ٹائپ 2 ذیابیطس میں بلڈ شوگر و کولیسٹرول کا اعتدال)، تاؤ پروٹین انحیطاط (الزائمر سے بچاؤ)، قوی اینٹی مائیکروبیل صلاحیت (ہیلیکوبیکٹر پائلوری اور کینڈیڈا البیکینز کے خلاف مدافعت) اور سوزش کش میکانزمز کی قطعی سائنسی توثیق کر دی ہے۔ اس تحقیقی مونوگراف میں دارچینی کی تنے و چھال کی تشریحی ساخت (Periderm, Phloem, Cambium, Xylem)، تجارتی گریڈنگ (Alba تا Hamburg)، کلاسک لٹریچر کی 55 مستند کتب کے اصل متون، کاشت کاری و پروسیسنگ، اور کلینیکل و فارماکوکائنیٹک اصولوں کا 20 ابواب میں احاطہ کیا گیا ہے۔ مزید معلومات پر MORE INFO: <a href="https://www.unitib.com/2026/11/cinnamomum-verum-ceylon-cinnamon-darchini-benefits.html">https://www.unitib.com/2026/11/cinnamomum-verum-ceylon-cinnamon-darchini-benefits.html</a></p>
+
+MEDIA_ASSETS_SLUGS:
+*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Cinnamomum verum\261123\media* use following slugs:
+-- Image1 SLUG: "https://archive.org/download/ceylon-cinnamon-darchini-261123/cinnamomum_verum_quills.jpg"
+-- Image2 SLUG: "https://archive.org/download/ceylon-cinnamon-darchini-261123/cinnamomum_cassia_bark.jpg"
+-- Image3 SLUG: "https://archive.org/download/ceylon-cinnamon-darchini-261123/cinnamomum_verum_leaves.jpg"
+-- Image4 SLUG: "https://archive.org/download/ceylon-cinnamon-darchini-261123/cinnamomum_verum_flowers.jpg"
+-- Image5 SLUG: "https://archive.org/download/ceylon-cinnamon-darchini-261123/cinnamomum_verum_fruits.jpg"
+-- Image6 SLUG: "https://archive.org/download/ceylon-cinnamon-darchini-261123/cinnamomum_verum_plantation.jpg"
+-- Image7 SLUG: "https://archive.org/download/ceylon-cinnamon-darchini-261123/cinnamon_market_varieties_quills.jpg"
+-- Image8 SLUG: "https://archive.org/download/ceylon-cinnamon-darchini-261123/cinnamon_stem_bark_anatomy.jpg"
+-- Image9 SLUG: "https://archive.org/download/ceylon-cinnamon-darchini-261123/cinnamomum_verum_global_map.png"
+
+CREATOR: "UniTib.Com Archive"

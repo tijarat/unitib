@@ -1,0 +1,10 @@
+TITLE: جنگلی املی (Mucuna gigantea): مکمل طبی و سائنسی مونوگراف
+SHORT_DESCRIPTION: پہاڑی و جنگلی املی (Mucuna gigantea) کے نباتاتی اعضاء، قدرتی L-DOPA، اعصابی و ممسک خواص، خوراک، پارکنسنز ریسرچ اور احتیاطی تدابیر پر جامع مونوگراف۔
+LABELS: جنگلی املی, پہاڑی املی, Mucuna gigantea, بڑا کونچ, طب یونانی, مفردات, آیوروید, L-DOPA, ادویہ مفردہ, پارکنسنز
+SLUG: mucuna-gigantea-jangli-imli-urdu-monograph
+
+HTML_PARAGRAPHS:
+<div class="intro-highlight" dir="rtl" lang="ur" style="background-color: #f8f9fa; border-right: 4px solid #1e7e34; padding: 18px 24px; margin: 25px 0; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+  <h2 style="color: #155724; margin-top: 0; font-size: 1.45rem; font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;">جنگلی املی (Mucuna gigantea): اعصابی قوت اور قدیم و جدید طبی تحقیقات کا عظیم سنگم</h2>
+  <p style="font-size: 1.15rem; line-height: 1.9; color: #2d3748; margin-bottom: 0; font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;"><strong>جنگلی املی</strong> یا <strong>پہاڑی املی</strong> (<span dir="ltr" lang="la"><em>Mucuna gigantea</em></span>) برصغیر پاک و ہند کے پنسار دواخانوں، طبِ یونانی اور آیوروید کی ایک نایاب، وزنی اور کثیر الفوائد مفرد دوا ہے۔ عام املی کے مقابلے میں چار گنا بڑے، سکے نما چپٹے اور لکڑی کی مانند سخت ان بیجوں کو روایتی اطباء 'بڑا کونچ' اور ممسک و مغلظِ منی کا سرتاج مانتے ہیں۔ جدید بائیو میڈیکل فارماکولوجی کی رو سے یہ پودا قدرتی <strong>ایل ڈوپا (L-DOPA)</strong> سے لبریز ہے، جو دماغ میں ڈوپامائن کی سطح کو بحال کر کے رعشہ، لرزہ (پارکن سنز) اور اعصابی سوزش کے خاتمے میں کلیدی کردار ادا کرتا ہے۔</p>
+</div>

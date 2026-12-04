@@ -1,0 +1,10 @@
+TITLE: دارچینی (Cinnamomum verum): مکمل طبی و سائنسی مونوگراف
+SHORT_DESCRIPTION: دارچینی (Cinnamomum verum) کے یونانی و آیورویدک مزاج، سائنسی و طبی فوائد، کیمیائی اجزاء، ذیابیطس ریسرچ، خوراک اور احتیاطی تدابیر پر تحقیقی مونوگراف۔
+LABELS: دارچینی, Cinnamomum verum, طب یونانی, مفردات, آیوروید, Ceylon Cinnamon, دارچینی کے فوائد, دارچینی اور ذیابیطس, ادویہ مفردہ
+SLUG: cinnamomum-verum-ceylon-cinnamon-urdu-monograph
+
+HTML_PARAGRAPHS:
+<div class="intro-highlight" dir="rtl" lang="ur" style="background-color: #f8f9fa; border-right: 4px solid #1e7e34; padding: 18px 24px; margin: 25px 0; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+  <h2 style="color: #155724; margin-top: 0; font-size: 1.45rem; font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;">دارچینی (سائلون سینامون): قدیم شفابخش روایات اور جدید طبی تحقیقات کا باوقار سنگم</h2>
+  <p style="font-size: 1.15rem; line-height: 1.9; color: #2d3748; margin-bottom: 0; font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', serif;"><strong>دارچینی</strong> (<span dir="ltr" lang="la">Cinnamomum verum</span>) جسے دنیائے نباتات میں 'حقیقی دارچینی' (<span dir="ltr" lang="en">True Ceylon Cinnamon</span>) کہا جاتا ہے، طب یونانی، آیوروید اور جدید سائنسی فارماکولوجی کی ایک کثیر الفوائد اور بنیادی مفرد دوا ہے۔ قدیم یونانی و اسلامی اطباء شیخ الرئیس بو علی سینا، ابو ریحان البیرونی اور ابن البیطار سے لے کر دورِ حاضر کی رینڈمائزڈ کلینیکل ٹرائلز تک، دارچینی کے اندر پائے جانے والے قدرتی اجزاء بالخصوص سِنامیلڈی ہائیڈ (<span dir="ltr" lang="en">Cinnamaldehyde</span>)، پرو اینتھوسائیانڈنز اور یوجینول نظامِ ہاضمہ کی تقویت، انسولین کی حساسیت میں اضافہ، قلبی تحفظ اور طاقتور دافع سوزش و مانع تکسید صلاحیتوں کے باعث طبی مسلمہ کی حیثیت رکھتے ہیں۔</p>
+</div>

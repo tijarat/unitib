@@ -1,0 +1,35 @@
+================================================================================
+UniTib.com — Media Plan & Visual Assets Blueprint
+موضوع: زلال البول (Zulal al-Bawl — Albuminuria / Proteinuria)
+فولڈر: BIYAZ\زلال البول-2612030913\images\
+تاریخ: 3 دسمبر 2026ء
+================================================================================
+
+IMAGE 1: HERO IMAGE (مرکزی طبی و تشریحی خاکہ)
+--------------------------------------------------------------------------------
+- فائل کا نام: hero_zulal_ul_bawl_renal_filtration.jpg
+- مقصد: گردے اور نیفرون کے گلو میرولس (Glomerulus) کی فلٹریشن جھلی سے البیومین پروٹین کے اخراج کا سائنسی خاکہ مع یونانی نباتات (خارخسک و کاسنی)۔
+- پرامپٹ (Prompt):
+  "Generate a dignified, ultra-sharp 3D biomedical editorial illustration suitable for a nephrology medical journal cover representing Albuminuria / Proteinuria (Zulal al-Bawl). Composition: Clean anatomical 3D cutaway of a human kidney and magnified translucent nephron glomerulus showing healthy red blood cells staying inside the capillary tuft while glowing golden-amber albumin protein molecules leak across a damaged, inflamed glomerular filtration barrier into Bowman's space, framed subtly by refined botanical silhouettes of Tribulus terrestris and Cichorium intybus. Deep navy and slate medical studio background, clean lighting, 8k resolution, strictly NO text or distorted labels."
+- متبادل متن (Alt Text): زلال البول: گردے کی فلٹریشن جھلی سے پروٹین کے اخراج کا 3D سائنسی تشریحی خاکہ
+- اردو کیپشن (Caption): گردے کا گلو میرولر فلٹریشن بیریئر: صحت مند حالت میں پروٹین خون میں رہتی ہے، جبکہ زلال البول میں جھلی متاثر ہونے سے البیومین پیشاب میں خارج ہونے لگتی ہے۔
+- تجویز کردہ مقام: مقالے کے آغاز میں (تعارف سے قبل)۔
+
+--------------------------------------------------------------------------------
+IMAGE 2: KDIGO DIAGNOSTIC THRESHOLDS INFOGRAPHIC (لیبارٹری و اسٹیجنگ چارٹ)
+--------------------------------------------------------------------------------
+- فائل کا نام: kdigo_albuminuria_grading_chart.png
+- مقصد: بین الاقوامی KDIGO گائیڈ لائنز (A1, A2 Microalbuminuria, A3 Macroalbuminuria, Nephrotic Syndrome) اور طب یونانی کی درجہ بندی واضح کرنا۔
+- متبادل متن (Alt Text): زلال البول کی بین الاقوامی KDIGO درجہ بندی (uACR اور 24 گھنٹے پروٹین) اور طب یونانی مطابقت
+- اردو کیپشن (Caption): KDIGO کی تشخیصی درجہ بندی (A1 تا A3 اور نیفروٹک رینج): اسپاٹ uACR، 24 گھنٹے پیشاب پروٹین اور طبِ یونانی کے ضعفِ ماسکہ سے مطابقت۔
+- تجویز کردہ مقام: "تشخیص، لیبارٹری ٹیسٹ اور KDIGO درجہ بندی" کے عنوان کے تحت۔
+
+--------------------------------------------------------------------------------
+IMAGE 3: TEMPERAMENT & RENAL PATHOLOGY MATRIX (مزاج اور علاجی اصول)
+--------------------------------------------------------------------------------
+- فائل کا نام: unani_renal_temperament_herbs.png
+- مقصد: گردے کی قوتِ ماسکہ کی کمزوری (سرد تر مزاج)، ورمِ گردہ (گرم مزاج)، ذیابیطس اور شواہد پر مبنی جڑی بوٹیوں (خارخسک، کاسنی، بسکھپرا، مکو) کا خلاصہ۔
+- متبادل متن (Alt Text): زلال البول میں مزاج کا کردار، قوتِ ماسکہ کی کمزوری اور گردے کے تحفظ کی نباتاتی تدابیر
+- اردو کیپشن (Caption): زلال البول کا مزاجی محاکمہ: قوتِ ماسکہ کی سستی (بارد رطب)، التہابِ گردہ (حار یابس) اور نباتاتی ادویہ کے حفاظتی ضوابط۔
+- تجویز کردہ مقام: "طبِ یونانی میں علاجی تصور، مفردات و احتیاطیں" کے عنوان کے تحت۔
+================================================================================

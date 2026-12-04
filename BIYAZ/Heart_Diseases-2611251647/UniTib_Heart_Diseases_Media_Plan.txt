@@ -1,0 +1,45 @@
+================================================================================
+UniTib.com — Media Plan for Heart Diseases Monograph
+مونوگراف امراضِ قلب: تصویری و ملٹی میڈیا منصوبہ بندی
+================================================================================
+
+1. IMAGE 1 (HERO IMAGE):
+- File Name: heart_anatomy_coronary_circulation.png
+- Purpose: Human heart anatomy, four chambers, and major coronary arteries (LAD, LCx, RCA) supplying the myocardium.
+- Placement: Immediately below article-meta header, top of article.
+- Image Prompt: Scientific 3D medical textbook illustration of an intact human heart, showing internal chambers (atria and ventricles) and coronary arterial network (Left Anterior Descending, Circumflex, Right Coronary Artery) with non-overlapping educational pointer annotations on a pure white background.
+- Alt Text (Urdu): تشریح قلب اور کورونری شریانوں کا دورۂ خون — انسانی دل کی ساخت اور طب یونانی مفاہیم
+- Caption (Urdu): شکل 1: انسانی قلب کی بنیادی ساخت، چاروں خانے اور تاجی شریانیں (LAD، LCx، RCA) جو عضلۂ قلب کو خون مہیا کرتی ہیں۔
+
+2. IMAGE 2 (PATHOPHYSIOLOGY):
+- File Name: atherosclerosis_plaque_progression.png
+- Purpose: 4-stage progression of Atherosclerosis from normal endothelium to lipid streak, fibrous plaque, and fatal thrombus.
+- Placement: Inside section 'امراضِ قلب کی اقسام اور طبقاتی تقسیم' / 'پیتھوفزیولوجی'.
+- Image Prompt: 4-step medical diagram showing cross-section of a coronary artery: Step 1 Healthy Artery, Step 2 Endothelial Injury & LDL oxidation, Step 3 Fibrous Plaque Atheroma stenosis, Step 4 Plaque Rupture & Acute Thrombus formation, clean infographic style.
+- Alt Text (Urdu): شریانوں کی تنگی اور پلاک کے بڑھنے کا سائنسی عمل — تصلب الشرائین کا چار مرحلہ وار ارتقاء
+- Caption (Urdu): شکل 2: شریان کی اندرونی جھلی کی سوزش سے لے کر پلاک کے پھٹنے اور لوتھڑا بننے کا چار مرحلہ وار ارتقائی عمل۔
+
+3. IMAGE 3 (SPECIAL CLINICAL CASE):
+- File Name: bill_clinton_dietary_reversal_diagram.png
+- Purpose: Editorial medical artwork documenting Bill Clinton's cardiac journey: 2004 Quadruple Bypass, 2010 Stent Failure, and Dietary Reversal under Dr. Esselstyn & Dr. Ornish.
+- Placement: Prominently in section 'امریکی صدر بل کلنٹن کا دل کا سفر اور غذا کا معجزہ'.
+- Image Prompt: Medical editorial illustration transitioning left-to-right from a plaque-narrowed artery with metallic stent and surgical bypass sutures into unobstructed blood flow feeding a vibrant healthy heart surrounded by a whole-food plant-based diet of leafy greens, broccoli, legumes, berries, and walnuts, with top banner.
+- Alt Text (Urdu): بل کلنٹن کا قلبی سفر — سرجری بمقابلہ غذا کا معجزہ اور شریانوں کی شفایابی
+- Caption (Urdu): شکل 4: 2004 بائی پاس سرجری، 2010 میں بندش کا اعادہ، اور بالآخر ہول فوڈ پلانٹ بیسڈ غذا کے ذریعے شریانوں کی قدرتی شفایابی کا انقلابی سفر۔
+
+4. IMAGE 4 (BOTANICAL & UNANI MEDICINE):
+- File Name: unani_cardiac_temperament_herbs.png
+- Purpose: Phytochemical and clinical profile of key cardioprotective botanical medicines (Arjuna, Garlic, Saffron, Amla).
+- Placement: Inside section 'مفردات، ادویاتی نباتات اور غذائی اجزاء کی سائنسی و روایتی تحقیق'.
+- Image Prompt: Elegant phytomedicine infographic showcasing Terminalia arjuna bark, Allium sativum (garlic bulbs), Crocus sativus (saffron threads), and Phyllanthus emblica (amla fruits) with active chemical constituents and traditional Unani cardiac tonic properties.
+- Alt Text (Urdu): دل کو تقویت دینے والی مستند ادویاتی جڑی بوٹیاں — ارجن، لہسن، زعفران اور آنولہ
+- Caption (Urdu): شکل 5: ارجن کی چھال، لہسن، زعفران اور آنولہ — کلینکل و روایتی بنیادوں پر دل کے محافظ مفردات۔
+
+5. IMAGE 5 (EMERGENCY RED FLAGS):
+- File Name: heart_emergency_warning_signs.png
+- Purpose: High-contrast, clean emergency red-flag symptoms chart (Crushing chest pain, left arm radiation, severe dyspnea, cold sweating -> Call 1122).
+- Placement: Directly within section 'خطرے کی علامات — کب فوری ایمرجنسی طبی امداد ناگزیر ہے؟'.
+- Image Prompt: High-visibility emergency medical alert diagram highlighting 4 cardinal signs of Acute Myocardial Infarction: retrosternal crushing pain, radiating pain to left arm/jaw, severe dyspnea, profuse diaphoresis, instructing immediate emergency 1122 call.
+- Alt Text (Urdu): دل کے دورے کی ایمرجنسی علامات — فوری 1122 کال کرنے کے رہنما اشارے
+- Caption (Urdu): شکل 3: ہارٹ اٹیک اور قلبی ایمرجنسی کی سرخ علامات جن کے ظاہر ہوتے ہی فوری ہسپتال پہنچنا لازم ہے۔
+================================================================================

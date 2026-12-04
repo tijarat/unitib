@@ -1,0 +1,16 @@
+# ==============================================================================
+# UniTib.com — Master Execution Workflow Trigger
+# فائل: MasterPrompt.txt
+# ==============================================================================
+
+1. Flush any older cache, verify environment & required libraries (python-docx, PIL, bs4, matplotlib).
+2. Read the disease topic, SEO keywords, and special instructions from "BIYAZ\Info.txt".
+3. Execute master prompt file "BIYAZ\Prompt.txt" adhering strictly to "BIYAZ\Page_Template_URDU_Disease.html" and classical references in "BIYAZ\Unani_Books_Reference.txt".
+4. Generate all required deliverables into "BIYAZ\[Disease]-[yymmddhh24mi]\":
+   - [yymmddhh24mi].html (and UniTib_[Disease]_Blogger_HTML.html)
+   - [yymmddhh24mi].docx (and UniTib_[Disease]_Urdu_Article.docx)
+   - [yymmddhh24mi].txt (Info file with slug, title, search description <150 chars, keyword counts)
+   - UniTib_[Disease]_Media_Plan.txt
+   - images\ (high-resolution diagrams without text overlap)
+5. Show comprehensive summary and verified clickable file links at the end.
+ 

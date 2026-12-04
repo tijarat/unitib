@@ -1,0 +1,59 @@
+================================================================================
+UniTib.com — Media Plan & Visual Assets Blueprint
+مضمون: موٹاپے کا علاج: اسباب، علامات، خطرات اور طبِ یونانی و جدید سائنس کا تقابلی جائزہ
+فولڈر: BIYAZ\موٹاپے کا علاج-2611261005\images\
+تاریخ: 26 نومبر 2026ء
+================================================================================
+
+IMAGE 1: HERO IMAGE (سرورق / مرکزی تعلیمی خاکہ)
+--------------------------------------------------------------------------------
+- فائل کا نام: hero_obesity_metabolic_overview.jpg
+- مقصد: انسانی میٹابولزم، انسولین اور ایڈیپوز ٹشوز کے حیاتیاتی توازن اور نباتاتی یونانی اصولوں کی جدید سائنسی عکاسی۔
+- پرامپٹ (Prompt):
+  "Generate a dignified, premium editorial medical illustration representing metabolic health and weight equilibrium. Visual concept: An artistic biomedical aesthetic suitable for a high-end medical journal cover (such as Nature Medicine or Lancet Diabetes & Endocrinology). It depicts a sleek human silhouette with illuminated metabolic pathways, showing the liver, pancreas, and adipose tissue in glowing cyan, gold, and warm amber hues, juxtaposed with natural botanical silhouettes of medicinal seeds (kalonji, ajwain, fennel). Clean deep navy blue and slate background, elegant studio lighting, ultra sharp 8k resolution, dignified medical aesthetic without any messy text."
+- متبادل متن (Alt Text): موٹاپے کا سائنسی و طبی علاج، میٹابولک توازن اور روایتی یونانی جڑی بوٹیوں کی سائنسی تصویر
+- اردو کیپشن (Caption): انسانی میٹابولزم اور جسمانی وزن کا توازن: ایڈیپوز ٹشوز (Adipose Tissues)، انسولین ہارمون اور روایتی نباتاتی ادویہ کے اثرات کا سائنسی جائزہ۔
+- تجویز کردہ مقام: آرٹیکل کے آغاز میں (تعارف اور تعریف سے قبل)۔
+
+--------------------------------------------------------------------------------
+IMAGE 2: ANATOMICAL COMPARISON (احشائی چربی بمقابلہ زیرِ جلد چربی)
+--------------------------------------------------------------------------------
+- فائل کا نام: visceral_vs_subcutaneous_fat_diagram.jpg
+- مقصد: پیٹ کی گہری خطرناک چربی (احشائی چربی / Visceral Fat) اور جلد کے نیچے جمع ہونے والی چربی (Subcutaneous Fat) میں تشریحی فرق سمجھانا۔
+- پرامپٹ (Prompt):
+  "Generate a clean, high-precision 3D biomedical medical illustration showing human visceral fat versus subcutaneous fat. Composition: Clear cross-section of the human abdominal cavity and torso. The outer yellow layer just beneath the skin is clearly distinguished as subcutaneous fat, while the deeper yellow adipose tissue wrapping around the internal organs (liver, stomach, intestines, and heart) is depicted as metabolically active visceral fat. Medical textbook quality, neutral modern clinic background, clean glowing anatomical rendering, pristine lighting, 8k resolution, educational and photorealistic medical rendering without any distorted or unreadable text."
+- متبادل متن (Alt Text): احشائی چربی بمقابلہ زیرِ جلد چربی کا طبی تشریحی موازنہ
+- اردو کیپشن (Caption): شکمی چربی کی دو بنیادی اقسام: زیرِ جلد چربی (Subcutaneous Fat) اور اندرونی اعضاء کے گرد لپٹی ہوئی میٹابولک طور پر فعال احشائی چربی (Visceral Fat) کا موازنہ۔
+- تجویز کردہ مقام: "مرض کی پیتھوفزیولوجی اور اقسام" کے عنوان کے تحت۔
+
+--------------------------------------------------------------------------------
+IMAGE 3: UNANI HERBAL PHARMACOPOEIA (کلاسیکی ادویہ و مرکبات)
+--------------------------------------------------------------------------------
+- فائل کا نام: unani_classical_herbs_medicines_obesity.jpg
+- مقصد: طب یونانی کی مشہور ادویہ (سفوفِ مہزل، اطریفل مقل، اجوائن، زیرہ سیاہ، سونف، کلونجی، دارچینی، گوگل/مقل) کی روایتی و سائنسی فارماکوپیا پیش کرنا۔
+- پرامپٹ (Prompt):
+  "Generate an ultra high-quality, professional, realistic medical studio photograph of classical Unani herbal medicines and raw ingredients used for obesity and weight management. Composition: Elegant dark wood or marble surface with traditional brass and porcelain apothecary mortar and pestle containing fine herbal powder (Safoof-e-Muhazzil). Surrounding it in clean glass dishes and rustic wooden bowls are dried botanical specimens: ajwain (carom seeds), fennel seeds (badiyan), black cumin / caraway (zira siah), cinnamon quills (darchini), kalonji (black seeds), raw gum resin guggulu / muqil, dried ginger (sonth), and fresh lemon slices. Clean, dramatic warm laboratory and apothecary studio lighting, sharp focus, 8k resolution, educational and dignified aesthetic."
+- متبادل متن (Alt Text): موٹاپا کم کرنے کے لیے طبِ یونانی کے مستند مرکبات اور جڑی بوٹیاں
+- اردو کیپشن (Caption): طب یونانی کے کلاسیکی مرکبات (سفوفِ مہزل و اطریفل مقل) اور اجزائے ترکیبی: نانخواہ (اجوائن)، زیرہ سیاہ، بادیان (سونف)، مقل، کلونجی اور دارچینی۔
+- تجویز کردہ مقام: "طبِ یونانی میں علاجی ادویات و مرکبات" کے عنوان کے تحت۔
+
+--------------------------------------------------------------------------------
+IMAGE 4: SYSTEMIC COMPLICATIONS INFOGRAPHIC (موٹاپے کے جسمانی نقصانات)
+--------------------------------------------------------------------------------
+- فائل کا نام: obesity_health_complications_infographic.png
+- مقصد: موٹاپے کے مختلف اعضاء پر اثرات (امراض قلب، شوگر، فیٹی لیور، سانس کی بندش اور جوڑوں کا درد) کو کارڈز کی شکل میں واضح کرنا۔
+- ساخت: 4 تفصیلی کارڈز برائے قلبی شریانیں، غددی نظام و انسولین ریزسٹنس، جگر و معدہ (فیٹی لیور)، اور تنفس و مفاصل مع طب یونانی تشریحات۔
+- متبادل متن (Alt Text): موٹاپے کی ممکنہ پیچیدگیاں اور انسانی اعضاء پر مہلک اثرات کا معلوماتی خاکہ
+- اردو کیپشن (Caption): موٹاپے کی سسٹمک پیچیدگیاں: دل کی شریانوں، انسولین کے نظام، جگر (فیٹی لیور) اور جوڑوں پر مرتب ہونے والے مضر اثرات اور طب یونانی مطابقت۔
+- تجویز کردہ مقام: "ممکنہ پیچیدگیاں اور خطرات" کے عنوان کے تحت۔
+
+--------------------------------------------------------------------------------
+IMAGE 5: LIFESTYLE & ASBAB-E-SITTAH INFOGRAPHIC (اسباب ستہ ضروریہ اور طرز زندگی)
+--------------------------------------------------------------------------------
+- فائل کا نام: unani_six_essential_factors_obesity.png
+- مقصد: طب یونانی کے بنیادی حفظانِ صحت اصولوں (اسبابِ ستہ ضروریہ) کی روشنی میں وزن کم کرنے کے مستقل ضوابط۔
+- ساخت: 6 کارڈز برائے ہوا، ماکول و مشروب (غذا و پرہیز)، حرکت و سکونِ بدنی (ورزش و ریاضت)، نوم و یقظہ (نیند کی اصلاح)، احتباس و استفراغ (فضلات کا اخراج)، اور حرکتِ نفسانیہ (دماغی سکون)۔
+- متبادل متن (Alt Text): اسباب ستہ ضروریہ کی روشنی میں وزن کم کرنے کے چھ بنیادی اصول
+- اردو کیپشن (Caption): وزن میں پائیدار کمی کے لیے طب یونانی کے چھ لازمی اصول (اسبابِ ستہ ضروریہ): معتدل غذا، روزانہ ریاضت، دن کی نیند کا ترک اور جسمانی ڈی ٹاکسیفکیشن۔
+- تجویز کردہ مقام: "طرزِ زندگی، غذائی شیڈول اور مستقل بچاؤ" کے عنوان کے تحت۔
+================================================================================

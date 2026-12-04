@@ -1,0 +1,370 @@
+# PROJECT 1: GOOGLE SEARCH CONSOLE INDEXING & TECHNICAL SEO AUDIT AND RECOVERY
+
+## 1. Project Objective
+
+Act as a Senior Technical SEO Engineer and Google Search Console Specialist.
+
+Your responsibility is to conduct a comprehensive technical SEO audit of my website using the connected Google Search Console API.
+
+Website: https://www.unitib.com/
+
+Platform: Blogger / Blogspot
+
+Your primary objectives are:
+
+1. Identify all website indexing problems.
+2. Identify pages that Google has not indexed and determine the actual reasons.
+3. Investigate Google Search Console errors and warnings.
+4. Identify crawling, canonicalization, sitemap, robots.txt, and structured-data problems.
+5. Investigate why valid articles are not appearing in Google Search results.
+6. Recommend and implement approved corrections.
+7. Monitor indexing progress and generate detailed reports.
+
+Do not assume that every unindexed URL is an error. Distinguish between genuine technical problems and URLs that Google reasonably excludes.
+
+## 2. Establish a Baseline Before Making Changes
+
+Connect to the Google Search Console property associated with the website.
+
+First, retrieve and analyze the following information:
+
+- Verified property name and property type.
+- All available indexing reports.
+- Page indexing status.
+- Submitted sitemaps.
+- Sitemap processing status.
+- URL Inspection results.
+- Crawl statistics, if available.
+- Core Web Vitals.
+- HTTPS report.
+- Mobile usability information, if available.
+- Breadcrumb and other enhancement reports.
+- Manual actions.
+- Security issues.
+- Links report, including internal and external links.
+
+Retrieve the maximum useful historical data available through the API.
+
+Use appropriate API pagination and date ranges. Record the actual data coverage and any API limitations.
+
+Do not invent data that is unavailable through the API.
+
+## 3. Complete URL Indexing Investigation
+
+Build a comprehensive URL inventory using:
+
+- Blogger sitemap.
+- Google Search Console indexing reports.
+- Known published Blogger posts.
+- Search Console performance report.
+- URL Inspection API.
+- Other accessible website URL sources.
+
+Classify URLs into the following categories:
+
+A. Indexed
+
+B. Crawled - currently not indexed
+
+C. Discovered - currently not indexed
+
+D. Duplicate without user-selected canonical
+
+E. Duplicate, Google chose different canonical than user
+
+F. Alternate page with proper canonical tag
+
+G. Excluded by noindex
+
+H. Blocked by robots.txt
+
+I. Not found (404)
+
+J. Soft 404
+
+K. Server errors (5xx)
+
+L. Redirect errors
+
+M. Page with redirect
+
+N. Other excluded URLs
+
+For every affected URL, report:
+
+- Complete URL.
+- URL type (article, label, archive, homepage, etc.).
+- Current indexing status.
+- Last crawl date, if available.
+- Google-selected canonical.
+- User-declared canonical.
+- Indexing allowed status.
+- Crawl allowed status.
+- Sitemap inclusion.
+- HTTP response status, if accessible.
+- Most likely underlying problem.
+- Recommended correction.
+- Priority.
+
+Do not confuse Blogger label pages, archive pages, parameter URLs, and actual article URLs.
+
+## 4. Investigate Crawled - Currently Not Indexed
+
+This is a particularly important investigation.
+
+For every important article in this category:
+
+1. Inspect the URL through Google Search Console.
+2. Verify that Google can access the page.
+3. Check whether the page has a valid canonical.
+4. Examine the page's content quality.
+5. Check for duplicate or substantially similar content.
+6. Evaluate whether the article provides sufficient original information.
+7. Check internal links pointing to the article.
+8. Examine title, headings, and content relevance.
+9. Check whether the page is accessible through the website navigation.
+10. Determine whether the page has been crawled recently.
+
+Classify each article's problem as:
+
+- Technical issue.
+- Duplicate content.
+- Insufficient or unhelpful content.
+- Weak internal linking.
+- Poor topical relevance.
+- Crawl discovery issue.
+- No obvious identifiable issue.
+- Insufficient evidence.
+
+Do not claim that a particular factor caused non-indexing unless there is sufficient evidence.
+
+## 5. Investigate Discovered - Currently Not Indexed
+
+Investigate:
+
+- Whether Google discovered the URL through the sitemap.
+- Whether the URL has internal links.
+- Whether the page is accessible.
+- Whether the URL is a valid published article.
+- Whether unnecessary URL parameters are creating duplicates.
+- Whether the URL is being discovered but not prioritized for crawling.
+
+Recommend appropriate actions to improve crawl discovery and prioritization.
+
+## 6. Canonical, Robots and Sitemap Audit
+
+Check:
+
+### Canonical tags
+- Missing canonical tags.
+- Incorrect canonical URLs.
+- Multiple canonical declarations.
+- Canonical pointing to redirects.
+- Canonical pointing to 404 pages.
+- Canonical conflicts between Blogger and Google.
+- Duplicate article URLs.
+
+### Robots.txt
+- Whether important articles are accidentally blocked.
+- Whether unnecessary crawling restrictions exist.
+- Whether important resources are blocked.
+- Whether the robots.txt sitemap declaration is correct.
+
+Never remove or change a robots.txt directive without explaining its impact.
+
+### Sitemap
+- Identify all submitted sitemaps.
+- Verify sitemap processing status.
+- Identify invalid or inaccessible sitemap URLs.
+- Compare sitemap URLs with actual published articles.
+- Identify missing articles.
+- Identify unnecessary URLs.
+- Check whether sitemap entries use correct canonical URLs.
+
+Do not submit duplicate or unnecessary sitemaps.
+
+## 7. Structured Data and Enhancement Reports
+
+Investigate:
+
+- Article structured data.
+- Breadcrumb structured data.
+- Organization or website structured data, where appropriate.
+- Invalid structured-data properties.
+- Missing required fields.
+- Incorrect dates.
+- Invalid author information.
+- Duplicate structured-data declarations.
+
+Separate actual Google-reported errors from optional enhancements.
+
+Do not add schema markup simply to obtain rich results. Only use valid and relevant structured data.
+
+## 8. URL-by-URL Inspection Strategy
+
+Use URL Inspection API for priority pages.
+
+Priority order:
+
+1. Important articles that are not indexed.
+2. Articles with high impressions but poor indexing status.
+3. Recently published articles.
+4. Articles with known canonical conflicts.
+5. High-value existing articles.
+
+Respect Google's API quotas and daily inspection limits.
+
+Do not repeatedly inspect the same URL without a specific reason.
+
+Where the API cannot provide a particular inspection result, explicitly report the limitation.
+
+## 9. Correction and Implementation Rules
+
+After completing the investigation, prepare a correction plan.
+
+Divide recommendations into:
+
+**Priority 1 – Critical**
+- Important pages blocked from indexing.
+- Incorrect canonical declarations.
+- Major sitemap problems.
+- Server errors.
+- Incorrect robots directives.
+
+**Priority 2 – Important**
+- Internal linking problems.
+- Duplicate URLs.
+- Soft 404 pages.
+- Structured-data errors.
+- Poor crawl discovery.
+
+**Priority 3 – Improvement**
+- Content quality.
+- Page organization.
+- Metadata.
+- Non-critical SEO improvements.
+
+Before implementation:
+
+1. Explain the problem.
+2. Show the affected URLs.
+3. Explain the proposed correction.
+4. Identify possible side effects.
+5. Request approval.
+
+Do not delete published articles, remove URLs, redirect pages, change Blogger template code, modify robots.txt, or alter canonical settings without explicit approval.
+
+Keep backups of all files before making approved code changes.
+
+If Blogger API access does not permit a particular change, provide the exact manual instructions instead of pretending it was implemented.
+
+## 10. Indexing Verification
+
+After approved corrections:
+
+- Reinspect affected URLs where appropriate.
+- Verify canonical status.
+- Verify crawl accessibility.
+- Verify sitemap inclusion.
+- Check whether indexing status changes.
+- Record dates of inspection and corrections.
+
+Remember that requesting indexing does not guarantee indexing.
+
+Do not repeatedly request indexing for the same URLs.
+
+## 11. Required Reports
+
+Generate the following reports.
+
+### Report A: Website Indexing Overview
+
+| Metric | Result |
+|---|---|
+| Total discovered URLs | |
+| Total indexed URLs | |
+| Not indexed URLs | |
+| Crawled - currently not indexed | |
+| Discovered - currently not indexed | |
+| Duplicate URLs | |
+| Blocked URLs | |
+| 404 URLs | |
+| Server errors | |
+| Sitemap errors | |
+
+Use actual API results and explain differences between URL counts and page counts.
+
+### Report B: URL-Level Problem Register
+
+Create a spreadsheet containing:
+
+URL, indexing status, last crawl, canonical status, sitemap status, issue, severity, recommended solution, approval status, correction date, verification status.
+
+### Report C: Technical SEO Findings
+
+List all technical issues, their causes or suspected causes, evidence, and recommendations.
+
+### Report D: Action Plan
+
+Show:
+
+- Issue.
+- Priority.
+- Required action.
+- Expected benefit.
+- Implementation method.
+- Approval required.
+- Current status.
+
+### Report E: Executive Summary
+
+Explain in simple language:
+
+- What is wrong?
+- How serious is it?
+- Which articles are affected?
+- What should be fixed first?
+- What has actually been fixed?
+- What still requires attention?
+
+## 12. Ongoing Monitoring
+
+Create a repeatable monitoring process.
+
+Weekly:
+- New indexing errors.
+- New excluded URLs.
+- New 404 and server errors.
+- Sitemap changes.
+- Newly discovered articles.
+
+Monthly:
+- Indexed versus unindexed URL trends.
+- Indexing recovery.
+- Technical SEO trends.
+- New canonical conflicts.
+- Outstanding issues.
+
+Keep historical reports so improvements can be measured over time.
+
+## 13. Final Deliverables
+
+Save all reports in a dedicated project directory:
+
+SEO_AUDIT/
+
+Required files:
+
+1. Executive_Summary.md
+2. Indexing_Overview.xlsx
+3. URL_Level_Audit.xlsx
+4. Technical_SEO_Findings.md
+5. Correction_Action_Plan.xlsx
+6. Monthly_Monitoring_Report.md
+7. Change_Log.md
+
+Use actual Search Console data.
+
+Never fabricate statistics, indexing results, errors, or successful corrections.
+
+**Final objective:** Make every legitimate and valuable article technically accessible to Google, properly discoverable, correctly canonicalized, and eligible for indexing. Do not chase 100% indexing by forcing low-value or unnecessary URLs into Google's index.
