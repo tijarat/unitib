@@ -1,0 +1,16 @@
+# ==============================================================================
+# UniTib.com — General Topic Article Execution Workflow Trigger
+# فائل: MasterPrompt.txt
+# ==============================================================================
+
+1. Flush any older cache, verify environment & required libraries (python-docx, PIL, bs4).
+2. Read the Ubersuggest keyword, secondary keywords, article tier, internal links, and special instructions from "GENERAL\Info.txt".
+3. Execute master prompt file "GENERAL\Prompt.txt" adhering strictly to "GENERAL\Page_Template_URDU_General.html" and classical references in "GENERAL\Unani_Books_Reference.txt".
+4. Verify keyword cannibalization against existing URLs in "GENERAL\Info.txt", maintain 2,500–3,500 words (Standard) or 3,500–4,500 words (Pillar), keep paragraphs 3–4 lines max for AdSense readability, and include 3–5 internal links + 2–3 external authoritative links + 6–8 FAQPage-ready FAQs.
+5. Generate all required deliverables into "GENERAL\[Topic-Slug]-[yymmddhh24mi]\":
+   - [yymmddhh24mi].html (and UniTib_[Topic-Slug]_Blogger_HTML.html)
+   - [yymmddhh24mi].docx (and UniTib_[Topic-Slug]_Urdu_Article.docx)
+   - [yymmddhh24mi].txt (Slug, Title <65 chars, Search Description <150 chars, Labels <200 chars, Keyword counts, Image URLs)
+   - UniTib_[Topic-Slug]_Media_Plan.txt
+   - images\ (2–3 high-resolution diagrams/illustrations without text overlap and urdu text)
+6. Run HTML-to-DOCX parity audit (>= 99.0%) and zero-`<style>` Blogger audit, then present verified clickable file links at the end.

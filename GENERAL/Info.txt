@@ -1,0 +1,65 @@
+# ==============================================================================
+# UniTib.com — Ubersuggest General Article Input Parameters
+# فائل: Info.txt
+# طریقہ استعمال: جب بھی Ubersuggest سے نیا کی ورڈ یا Competitor Gap ملے،
+# درج ذیل خانوں میں تفصیل درج کریں اور MasterPrompt.txt چلائیں۔
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. UBERSUGGEST KEYWORD & OPPORTUNITY INPUT (کی ورڈ اور سرچ ڈیٹا)
+# ------------------------------------------------------------------------------
+Primary Keyword: "[مثلاً: قانون مفرد اعضاء]"
+Secondary / LSI Keywords: "[مثلاً: مفرد اعضاء، نظریہ مفرد اعضاء، صابر ملتانی، اعصابی عضلاتی غدی تحریک، فارماکوپیا قانون مفرد اعضاء]"
+Ubersuggest Type: "[Competitor Gaps / Keyword Opportunity]"
+Ubersuggest Impact: "[High / Medium / Low]"
+Ubersuggest Effort: "[Low / Medium / High]"
+Article Tier & Target Word Count: "[Standard: 2,500–3,500 words | Pillar: 3,500–4,500 words]"
+
+# ------------------------------------------------------------------------------
+# 2. SEO ANTI-CANNIBALIZATION & INTERNAL LINKING (متعلقہ اور موجودہ روابط)
+# ------------------------------------------------------------------------------
+Existing Related UniTib URLs (To Interlink & Avoid Cannibalization):
+- "[مثلاً: https://www.unitib.com/2025/.../simple-organopathic-law.html]"
+- "[مثلاً: https://www.unitib.com/2025/.../blog-post_23.html]"
+- "[مزید 1–3 متعلقہ UniTib مضامین کے لنکس]"
+
+Target Sub-Intent / Angle (اگر پہلے سے ملتا جلتا مضمون موجود ہو):
+"[مثلاً: موجودہ مضمون کو اپگریڈ کریں یا الگ ذیلی موضوع جیسے 'قانون مفرد اعضاء کے 6 درجاتِ تحریک اور فارماکوپیا کا مکمل رہنما' منتخب کریں]"
+
+Special Instructions:
+"[اگر کوئی خاص کتاب، نبض شناسی کا پہلو، یا نصابی تفصیل شامل کرنی ہو]"
+
+# ------------------------------------------------------------------------------
+# 3. OUTPUT DESTINATIONS (تیار کردہ فائلوں کی منزل)
+# ------------------------------------------------------------------------------
+Base Output Directory: C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\GENERAL\[Topic-Slug]-[yymmddhh24mi]\
+
+Required Deliverable Files in Output Directory:
+1. Blogger HTML File:
+   - Primary: [yymmddhh24mi].html
+   - Synced: UniTib_[Topic-Slug]_Blogger_HTML.html
+2. Word Document (Urdu RTL with embedded images & tables):
+   - Primary: [yymmddhh24mi].docx
+   - Synced: UniTib_[Topic-Slug]_Urdu_Article.docx
+3. Info & SEO Verification File:
+   - File: [yymmddhh24mi].txt
+4. Visual Media Plan:
+   - File: UniTib_[Topic-Slug]_Media_Plan.txt
+5. Images Directory:
+   - Folder: [Topic-Slug]-[yymmddhh24mi]\images\
+
+# ------------------------------------------------------------------------------
+# 4. INFO FILE SPECIFICATION ([yymmddhh24mi].txt کا فارمیٹ)
+# ------------------------------------------------------------------------------
+1. Suggested Slug: [lowercase-english-or-roman-urdu-hyphenated-slug.html]
+2. Keywords / Labels (Comma Separated, < 200 chars): [label1, label2, label3, ...]
+3. Title (SEO Title < 65 chars with Primary Keyword + English/Roman hook): [عنوان]
+4. Search Description (< 150 chars): [150 حروف سے کم میٹا ڈسکرپشن]
+5. Word Count Report: [Total HTML Words] | [Total DOCX Words] | [Parity %]
+6. SEO Keyword Counts:
+   a. [Primary Keyword] : [Count]
+   b. [Secondary Keyword 1] : [Count]
+   ...
+7. Images URL:
+   https://archive.org/download/[topic-slug]-[yymmdd]/[image1].jpg
+   https://archive.org/download/[topic-slug]-[yymmdd]/[image2].jpg

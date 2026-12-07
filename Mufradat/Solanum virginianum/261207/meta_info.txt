@@ -1,0 +1,28 @@
+TITLE: تحقیقاتِ مفردات: کنڈیاری / بھٹ کٹائی (Solanum virginianum) — ماہیت، شناخت، مزاج، افعال، استعمالات اور طبی تحقیقات
+SEO Title: کنڈیاری / بھٹ کٹائی (Solanum virginianum): خواص و فوائد
+SHORT_DESCRIPTION: کنڈیاری (Solanum virginianum) پر جامع تحقیقی مونوگراف: طب یونانی و آیوروید، دمہ و کھانسی میں فوائد، کیمیائی اجزاء سولاسوڈین، اور 55 کتب کے شواہد۔
+SEO Description: کنڈیاری (Solanum virginianum) پر جامع تحقیقی مونوگراف: طب یونانی و آیوروید، دمہ و کھانسی میں فوائد، کیمیائی اجزاء سولاسوڈین، اور 55 کتب کے شواہد۔
+LABELS: کنڈیاری, مہوکڑی, بھٹ کٹائی, موکڑی, Solanum virginianum, Solanum xanthocarpum, Kantakari, طب یونانی, مفردات, ادویہ مفردہ, Pharmacognosy, UniTib Research
+Search Keywords / Labels: کنڈیاری, مہوکڑی, بھٹ کٹائی, موکڑی, Solanum virginianum, Solanum xanthocarpum, Kantakari, طب یونانی, مفردات, ادویہ مفردہ, Pharmacognosy, UniTib Research
+SLUG: https://www.unitib.com/2026/12/solanum-virginianum-kantakari-kandiari-benefits.html
+Post Slug: solanum-virginianum-kantakari-kandiari-benefits
+HERB_URDU: کنڈیاری (بھٹ کٹائی)
+HERB_LATIN: Solanum virginianum L. (syn. Solanum xanthocarpum Schrad. & Wendl.)
+ENGLISH_SUBTITLE: Solanum virginianum L. (Kantakari / Yellow-berried Nightshade / Kandiari) — An Exhaustive Evidence-Based Phytopharmacological & Unani Research Monograph
+
+HTML_PARAGRAPHS:
+<p><strong>کنڈیاری / بھٹ کٹائی / مہوکڑی (<em>Solanum virginianum</em> L. / خاندانِ بادنجانیہ Solanaceae)</strong> برصغیر پاک و ہند کی وہ شہرۂ آفاق خاردار نبات ہے جسے طبِ یونانی میں <strong>"تاجِ ادویہ تنفس"</strong> اور آیوروید کے مشہور ترین مرکب <em>دَش مُولا (Dashamoola)</em> کے بنیادی رکن <strong>"کنٹکاری" (Kantakari)</strong> کے طور پر صدیوں سے انتہائی معتبر مقام حاصل ہے۔ زمین پر پھیلنے والی اس سدا بہار و کثیر سالہ بوٹی کے پورے جسم—تنا، پتے اور کاسۂ گل—پر سیدھے، تیز زرد کانٹے، گہرے بنفشی ستارہ نما پھول اور پکنے پر چمکدار زرد رنگ کے گول پھل لگتے ہیں۔ طبِ یونانی میں اسے گرم و خشک درجہ دوم، محللِ اورام، منضج و مخرجِ بلغم، دافعِ ضیق النفس (دمہ) اور مفتتِ حصاۃ (پتھری توڑ) مانا گیا ہے۔</p>
+<p>جدید فائیٹو کیمسٹری اور کلینیکل فارماکولوجی نے ثابت کیا ہے کہ کنڈیاری کے پھل، بیج اور جڑیں اسٹیرائیڈل گلائیکو الکلائڈز بالخصوص <strong>سولاسوڈین (Solasodine)</strong>، سولاسونین (Solasonine)، سولامارجین (Solamargine)، اور سولانوکارپین (Solanocarpine) سے لبریز ہیں، جو برونکو ڈائیلیشن (سانس کی نالیوں کو کھولنے)، ہسٹامین کی روک تھام اور سانس کے شدید امراض میں انقلابی اثرات مرتب کرتے ہیں۔ اس تحقیقی مونوگراف میں کنڈیاری کی نباتاتی تشریح، مارکیٹ میں پائی جانے والی مشابہ انواع (خصوصاً <em>Solanum viarum</em> اور ستیا ناسی <em>Argemone mexicana</em>) سے تفریق، طبِ کلاسک کی 55 مستند کتب کے اصل نصوص، اور کلینیکل و فارماکوکائنیٹک اصولوں کا 20 جامع ابواب میں مفصل احاطہ کیا گیا ہے۔ مزید معلومات پر MORE INFO: <a href="https://www.unitib.com/2026/12/solanum-virginianum-kantakari-kandiari-benefits.html">https://www.unitib.com/2026/12/solanum-virginianum-kantakari-kandiari-benefits.html</a></p>
+
+MEDIA_ASSETS_SLUGS:
+*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Solanum virginianum\261207\media* use following slugs:
+-- Image1 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_fruits.jpg"
+-- Image2 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_seeds.jpg"
+-- Image3 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_leaves.jpg"
+-- Image4 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_flowers.jpg"
+-- Image5 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_root_panchang.jpg"
+-- Image6 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_plant_habit.jpg"
+-- Image7 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_market_comparison.jpg"
+-- Image8 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_global_map.png"
+
+CREATOR: "UniTib.Com Archive"

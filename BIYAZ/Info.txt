@@ -20,23 +20,23 @@ Base Output Directory: C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Pr
 Required Deliverable Files in Output Directory:
 1. Blogger HTML File:
    - Primary: [yymmddhh24mi].html
-   - Synced: UniTib_[Disease]_Blogger_HTML.html
+   - Synced: UniTib_[Disease-Urdu-Roman]_Blogger_HTML.html
 2. Word Document (Urdu RTL with embedded images & tables):
    - Primary: [yymmddhh24mi].docx
-   - Synced: UniTib_[Disease]_Urdu_Article.docx
+   - Synced: UniTib_[Disease-Urdu-Roman]_Urdu_Article.docx
 3. Info & SEO Verification File:
    - File: [yymmddhh24mi].txt
 4. Visual Media Plan:
-   - File: UniTib_[Disease]_Media_Plan.txt
+   - File: UniTib_[Disease-Urdu-Roman]_Media_Plan.txt
 5. Images Directory:
-   - Folder: [Disease]-[yymmddhh24mi]\images\
+   - Folder: [Disease-Urdu-Roman]-[yymmddhh24mi]\images\
 
 # ------------------------------------------------------------------------------
 # 3. INFO FILE SPECIFICATION (انفو فائل کا فارمیٹ)
 # ------------------------------------------------------------------------------
 # تیار کردہ [yymmddhh24mi]-.txt فائل میں درج ذیل 5 نکات لازمی ہوں گے:
 1. Suggested Slug: [lowercase-english-hyphenated-slug.html]
-2. Keywords Comma Separated: [keyword1, keyword2, keyword3, ...]
+2. Keywords Comma Separated less than 200 chars: [keyword1, keyword2, keyword3, ...]
 3. Title: [مضمون کا مکمل اردو عنوان]
 4. Search Description not more than 150 character: [150 حروف سے کم میٹا ڈسکرپشن]
 5. SEO Keywords:
@@ -44,3 +44,8 @@ Required Deliverable Files in Output Directory:
 	b.	[keyword2] : [Count in article]
 	...
 	n.	[keywordn] : [Count in article]
+6.	Images URL : 
+		https://raw.githubusercontent.com/tijarat/unitib/main/BIYAZ/[Disease-Urdu-Roman]-[yymmddhh24mi]/images/[image1 name].jpg
+		https://raw.githubusercontent.com/tijarat/unitib/main/BIYAZ/[Disease-Urdu-Roman]-[yymmddhh24mi]/images/[image2 name].jpg
+		https://raw.githubusercontent.com/tijarat/unitib/main/BIYAZ/[Disease-Urdu-Roman]-[yymmddhh24mi]/images/[image... name].jpg
+		https://raw.githubusercontent.com/tijarat/unitib/main/BIYAZ/[Disease-Urdu-Roman]-[yymmddhh24mi]/images/[imagen name].jpg

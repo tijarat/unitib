@@ -7,9 +7,9 @@
 # ================================================================================
 
 # INPUT HERB SPECIFICATION (Ferula assa-foetida L.):
-Herb Urdu & Vernacular Name:                 [جامن]
-Scientific Botanical Name:                   [Syzygium cumini]
-Similar/False Products Adultrants			 [Prunus domestica، Ribes nigrum، Syzygium species]
+Herb Urdu & Vernacular Name:                 [کنڈیاری, مہوکڑی,بھٹ کٹائی, موکڑی ]
+Scientific Botanical Name:                   [Solanum virginianum]
+Similar/False Products Adultrants			 [Solanum viarum]
 Important Note : 
 1. In markets this product has very mixign confusing, false claims so each product shoud have picture which sell into the market 
 2. Also search light on each cinnamon quills ,varaety of Bark, Ca,bium, Sapwood, Heartwood, Growth Rings etc whch also sell on market quality
@@ -26,7 +26,7 @@ Important Note :
 ================================================================================
 # MASTER OPERATIONAL INSTRUCTIONS & COMPLIANCE MANDATE
 ================================================================================
-You are requried to flush previous cache and update python (executeable) files according to the updated prompts files before start.
+You are requried to flush previous cache and update python (executeable) files according to the updated prompts files before start. Do no start with already instructed by executeable files as prompts changes every time.
 You are instructed to produce an exhaustive, publication-grade, 20-section academic research monograph for UniTib.com by strictly adhering to the master architecture and standards locked in the following root files:
 
 1. `Prompt.txt`: Master research methodology, quality control rules, citation standards, and delivery specifications.
