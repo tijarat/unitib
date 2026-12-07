@@ -15,14 +15,14 @@ HTML_PARAGRAPHS:
 <p>جدید فائیٹو کیمسٹری اور کلینیکل فارماکولوجی نے ثابت کیا ہے کہ کنڈیاری کے پھل، بیج اور جڑیں اسٹیرائیڈل گلائیکو الکلائڈز بالخصوص <strong>سولاسوڈین (Solasodine)</strong>، سولاسونین (Solasonine)، سولامارجین (Solamargine)، اور سولانوکارپین (Solanocarpine) سے لبریز ہیں، جو برونکو ڈائیلیشن (سانس کی نالیوں کو کھولنے)، ہسٹامین کی روک تھام اور سانس کے شدید امراض میں انقلابی اثرات مرتب کرتے ہیں۔ اس تحقیقی مونوگراف میں کنڈیاری کی نباتاتی تشریح، مارکیٹ میں پائی جانے والی مشابہ انواع (خصوصاً <em>Solanum viarum</em> اور ستیا ناسی <em>Argemone mexicana</em>) سے تفریق، طبِ کلاسک کی 55 مستند کتب کے اصل نصوص، اور کلینیکل و فارماکوکائنیٹک اصولوں کا 20 جامع ابواب میں مفصل احاطہ کیا گیا ہے۔ مزید معلومات پر MORE INFO: <a href="https://www.unitib.com/2026/12/solanum-virginianum-kantakari-kandiari-benefits.html">https://www.unitib.com/2026/12/solanum-virginianum-kantakari-kandiari-benefits.html</a></p>
 
 MEDIA_ASSETS_SLUGS:
-*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Solanum virginianum\261207\media* use following slugs:
--- Image1 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_fruits.jpg"
--- Image2 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_seeds.jpg"
--- Image3 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_leaves.jpg"
--- Image4 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_flowers.jpg"
--- Image5 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_root_panchang.jpg"
--- Image6 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_plant_habit.jpg"
--- Image7 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_market_comparison.jpg"
--- Image8 SLUG: "https://archive.org/download/kantakari-kandiari-261207/solanum_virginianum_global_map.png"
+*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\solanum-virginianum\261207\media* use following slugs:
+-- Image1 SLUG: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/solanum-virginianum/261207/media/solanum_virginianum_fruits.jpg"
+-- Image2 SLUG: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/solanum-virginianum/261207/media/solanum_virginianum_seeds.jpg"
+-- Image3 SLUG: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/solanum-virginianum/261207/media/solanum_virginianum_leaves.jpg"
+-- Image4 SLUG: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/solanum-virginianum/261207/media/solanum_virginianum_flowers.jpg"
+-- Image5 SLUG: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/solanum-virginianum/261207/media/solanum_virginianum_root_panchang.jpg"
+-- Image6 SLUG: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/solanum-virginianum/261207/media/solanum_virginianum_plant_habit.jpg"
+-- Image7 SLUG: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/261207/media/solanum_virginianum_market_comparison.jpg"
+-- Image8 SLUG: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/solanum-virginianum/261207/media/solanum_virginianum_global_map.png"
 
 CREATOR: "UniTib.Com Archive"
