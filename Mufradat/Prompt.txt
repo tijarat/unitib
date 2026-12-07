@@ -368,7 +368,7 @@ Every researched herb monograph must be delivered in complete multi-channel publ
    - Embedded high-resolution botanical photographs for all Section 3 plant parts and the Section 11 map.
 
 2. **Publication-Ready HTML Document**:
-   - Conforming strictly to `/UNITIB/Mufradat/Post_Template_URDU.html`, `/UNITIB/Mufradat/Page_Template_URDU_Ihsan.html`, and Blogger theme `"C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\UNITIB_TEMPLATE\untib.xml"`.
+   - Conforming strictly to `/UNITIB/Mufradat/Page_Template_URDU_Ihsan.html`, and Blogger theme `"C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\UNITIB_TEMPLATE\untib.xml"`.
    - Complete H2, H3, H4 hierarchy, responsive tables, blockquotes, and risk warning banner.
    - **Zero Injected `<style>` Blocks**: The Blogger theme (`untib.xml`) already contains all built-in CSS styling for `#risk-warning`, `article section h2`, `article section h3`, `article section p`, tables, blockquotes, and `#about-author`. Under NO circumstances inject `<style>` tags or redundant CSS blocks into the HTML document.
    - Text Direction & Semantic Structure:
