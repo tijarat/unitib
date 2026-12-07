@@ -368,7 +368,7 @@ Every researched herb monograph must be delivered in complete multi-channel publ
    - Embedded high-resolution botanical photographs for all Section 3 plant parts and the Section 11 map.
 
 2. **Publication-Ready HTML Document**:
-   - Conforming strictly to `UNITIB_TEMPLATE/Post_Template_URDU.html`, `UNITIB_TEMPLATE/Page_Template_URDU_Ihsan.html`, and Blogger theme `untib.xml`.
+   - Conforming strictly to `/UNITIB/Mufradat/Post_Template_URDU.html`, `/UNITIB/Mufradat/Page_Template_URDU_Ihsan.html`, and Blogger theme `"C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\UNITIB_TEMPLATE\untib.xml"`.
    - Complete H2, H3, H4 hierarchy, responsive tables, blockquotes, and risk warning banner.
    - **Zero Injected `<style>` Blocks**: The Blogger theme (`untib.xml`) already contains all built-in CSS styling for `#risk-warning`, `article section h2`, `article section h3`, `article section p`, tables, blockquotes, and `#about-author`. Under NO circumstances inject `<style>` tags or redundant CSS blocks into the HTML document.
    - Text Direction & Semantic Structure:
@@ -382,18 +382,26 @@ Every researched herb monograph must be delivered in complete multi-channel publ
    - `TITLE`: [تحقیقاتِ مفردات 009: [پودے کا نام اردو] — ماہیت، شناخت، مزاج، افعال، استعمالات اور طبی تحقیقات]
    - `SHORT_DESCRIPTION`: Search description under 150 characters strictly.
    - `LABELS`: Comma-separated tags (Herb name, scientific name, Unani, Ayurveda, clinical uses).
-   - `SLUG`: "https://www.unitib.com/[yyyy]/[mm]/[scientific-name]-[english-name]-[urdu name in roman]-benefits.html"
+   - `SLUG`: "https://www.unitib.com/[yyyy]/[mm]/[herb-scientific-name]-[herb-english-name]-[urdu-name-in-roman]-benefits.html"
    - `HTML_PARAGRAPHS`: Two HTML formatted highlight introductory paragraphs.
 		--	At the end of paragraph link to مزید معلومات ہر MORE INFO https://www.unitib.com/[year]/[month]/[SLUG]
    - *Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Crocus sativus\261121\media*	use follwoing slugs
-	   -- `Image1 SLUG`: "https://archive.org/download/[english-name]-[urdu-name-roman]-[yymmdd]/[image-name1].png"
-	   -- `Image2 SLUG`: "https://archive.org/download/[english-name]-[urdu-name-roman]-[yymmdd]/[image-name2].png"
-	   -- `Image3 SLUG`: "https://archive.org/download/[english-name]-[urdu-name-roman]-[yymmdd]/[image-name3].png"   
-	   -- `Imagen SLUG`: "https://archive.org/download/[english-name]-[urdu-name-roman]-[yymmdd]/[image-namen].png"   
+	   -- `Image1 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name1].png"
+	   -- `Image2 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name2].png"
+	   -- `Image3 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name3].png"
+	   -- `Imagen SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-namen].png"
+	   -- `Image1 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name1].webp"
+	   -- `Image2 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name2].webp"
+	   -- `Image3 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name3].webp"
+	   -- `Imagen SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-namen].webp"	
+	   -- `Image1 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name1].jpg"
+	   -- `Image2 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name2].jpg"
+	   -- `Image3 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name3].jpg"
+	   -- `Imagen SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-namen].jpg"
    - `CREATOR`: "UniTib.Com Archive"	   
 **Directory Structure for Herb Output**:
 Save all assets inside:
-`Mufradat\[Herb Scientific Name]\[YYMMDD]\`
+`Mufradat\[herb-scientific-name]\[YYMMDD]\`
   ├── sections\             # Individual HTML section files (01 to 20)
   ├── media\                # High-res photos and generated maps
   ├── meta_info.txt         # SEO Title, Description, Labels, Slug
