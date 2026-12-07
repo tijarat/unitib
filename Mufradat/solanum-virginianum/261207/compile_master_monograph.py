@@ -444,7 +444,7 @@ def audit_word_count(html_path, docx_path):
     print(f"Style tags: {len(html_soup.find_all('style'))}")
 
 if __name__ == "__main__":
-    base_dir = r"C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Solanum virginianum\261207"
+    base_dir = r"C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\solanum-virginianum\261207"
     meta = read_meta_info(os.path.join(base_dir, "meta_info.txt"))
     html_path = build_master_html(base_dir, os.path.join(base_dir, "sections"), meta)
     docx_path = convert_html_to_docx(base_dir, html_path)
