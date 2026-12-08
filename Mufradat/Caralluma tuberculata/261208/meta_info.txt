@@ -1,0 +1,41 @@
+TITLE: تحقیقاتِ مفردات: پہاڑی چونگاں / پمنکے (Caralluma tuberculata) — ماہیت، شناخت، مزاج، افعال، استعمالات اور زہریلے ہم شکل پودوں سے تفریق
+SEO Title: پہاڑی چونگاں (Caralluma tuberculata): خواص، فوائد و پہچان
+SHORT_DESCRIPTION: پہاڑی چونگاں (Caralluma tuberculata) پر جامع تحقیقی مونوگراف: ذیابیطس و وزن میں فوائد، C. edulis و زہریلے تھوہر سے فرق اور 55 کتب کے شواہد۔
+SEO Description: پہاڑی چونگاں (Caralluma tuberculata) پر جامع تحقیقی مونوگراف: ذیابیطس و وزن میں فوائد، C. edulis و زہریلے تھوہر سے فرق اور 55 کتب کے شواہد۔
+LABELS: پہاڑی چونگاں, چونگاں, پمنکے, مرموٹ, Caralluma tuberculata, Apteranthes tuberculata, Caralluma edulis, ذیابیطس, طب یونانی, مفردات, UniTib Research
+Search Keywords / Labels: پہاڑی چونگاں, چونگاں, پمنکے, مرموٹ, Caralluma tuberculata, Apteranthes tuberculata, Caralluma edulis, ذیابیطس, طب یونانی, مفردات, UniTib Research
+SLUG: https://www.unitib.com/2026/12/caralluma-tuberculata-chunga-pamankay-benefits.html
+Post Slug: caralluma-tuberculata-chunga-pamankay-benefits
+HERB_URDU: پہاڑی چونگاں
+HERB_LATIN: Caralluma tuberculata N.E.Br. (syn. Apteranthes tuberculata)
+ENGLISH_SUBTITLE: Caralluma tuberculata N.E.Br. (Pahari Chunga / Pamankay) — An Exhaustive Evidence-Based Phytopharmacological, Toxicological & Unani Research Monograph
+
+HTML_PARAGRAPHS:
+<p><strong>پہاڑی چونگاں / پمنکے / مرموٹ (<em>Caralluma tuberculata</em> N.E.Br. / خاندانِ دفلہ Apocynaceae)</strong> پاکستان کے خشک، پتھریلے اور پہاڑی خطوں (خیبر پختونخوا، کوہِ نمک، پوٹھوہار، بلوچستان) میں قدرتی طور پر اگنے والی ایک رسیلی (Succulent) اور شدید کڑوی ادویاتی سبزی ہے۔ اس کے چوکور (4 کونوں والے) بے کانٹا تنے، گہرے جامنی ستارہ نما پھول اور پریگنین گلائیکوسائیڈز (Caratubersides) صدیوں سے ذیابیطس، موٹاپے، جوڑوں کے درد اور امراضِ معدہ کے لیے مستعمل ہیں۔</p>
+<p>پاکستانی مارکیٹ میں چونگاں کے نام پر میدانی قسم (<em>Caralluma edulis</em> / پِپّو) کے علاوہ انتہائی زہریلے سفید دودھ والے پودوں (<em>Euphorbia royleana</em>، <em>E. tirucalli</em>، <em>E. caducifolia</em>، <em>Cynanchum viminale</em> اور <em>Periploca aphylla</em>) کی ملاوٹ کا شدید خطرہ رہتا ہے۔ اس تحقیقی مونوگراف میں اصل چونگاں کی شناخت، زہریلے ہم شکل پودوں سے عملی تفریق، 55 مستند کتب کے شواہد اور جدید کلینیکل ریسرچ کا 20 ابواب میں مفصل احاطہ کیا گیا ہے۔ مزید معلومات پر MORE INFO: <a href="https://www.unitib.com/2026/12/caralluma-tuberculata-chunga-pamankay-benefits.html">https://www.unitib.com/2026/12/caralluma-tuberculata-chunga-pamankay-benefits.html</a></p>
+
+MEDIA_ASSETS_SLUGS:
+*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Caralluma tuberculata\261208\media* use following slugs:
+-- Image1 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_stems.webp"
+-- Image2 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_flowers.webp"
+-- Image3 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_pods_seeds.webp"
+-- Image4 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_root_habit.webp"
+-- Image5 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_vs_edulis.webp"
+-- Image6 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_toxic_adulterants.webp"
+-- Image7 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_global_map.webp"
+-- Image1 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_stems.png"
+-- Image2 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_flowers.png"
+-- Image3 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_pods_seeds.png"
+-- Image4 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_root_habit.png"
+-- Image5 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_vs_edulis.png"
+-- Image6 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_toxic_adulterants.png"
+-- Image7 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_global_map.png"
+-- Image1 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_stems.jpg"
+-- Image2 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_flowers.jpg"
+-- Image3 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_pods_seeds.jpg"
+-- Image4 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_root_habit.jpg"
+-- Image5 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_vs_edulis.jpg"
+-- Image6 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_toxic_adulterants.jpg"
+-- Image7 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Caralluma%20tuberculata/261208/media/caralluma_tuberculata_global_map.jpg"
+
+CREATOR: "UniTib.Com Archive"

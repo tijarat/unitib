@@ -7,13 +7,13 @@
 # ================================================================================
 
 # INPUT HERB SPECIFICATION (Chenopodium album):
-Herb Urdu & Vernacular Name:                 [پنرنوا]
-Scientific Botanical Name:                   [Boerhavia diffusa]
-Similar/False Products Adultrants			 [Trianthema portulacastrum,بسکھپرا, اِٹ سِٹ, Commicarpus plumbagineus, Boerhavia repens,Boerhavia coccinea]
+Herb Urdu & Vernacular Name:                 [پہاڑی چونگاں]
+Scientific Botanical Name:                   [Caralluma tuberculata]
+Similar/False Products Adultrants			 [Caralluma edulis, Euphorbia tirucalli, Euphorbia royleana, Euphorbia caducifolia, Cynanchum viminale, Periploca aphylla, Leptadenia pyrotechnica]
 Important Note : 
 1. In markets this product has very mixign confusing, false claims so each product shoud have picture which sell into the market 
 2. Also define distinguish with paksitan herb baskhapra, it sit etc so reader can identify.
-
+3. You can get clue from the information provided here "C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\PlantClue.txt" but keep remeber you have to verify.
 ================================================================================
 # MASTER OPERATIONAL INSTRUCTIONS & COMPLIANCE MANDATE
 ================================================================================
@@ -59,7 +59,7 @@ You are instructed to produce an exhaustive, publication-grade, 20-section acade
 # REQUIRED DELIVERABLES & DIRECTORY ARCHITECTURE
 ================================================================================
 Save all generated monograph assets inside the standardized directory:
-`Mufradat\[Scientific Binomial]\[YYMMDD]\`
+`Mufradat\[herb-scientific-name]\[YYMMDD]\`
   ├── sections\             # All 20 standalone section HTML files (01_sec1... to 20_sec20...)
   ├── media\                # Physical high-res botanical photos (seeds, leaves, bark, root, flowers) & map
   ├── meta_info.txt         # SEO Title (<60 chars), Short Description (<150 chars), Labels, Slug
