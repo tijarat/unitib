@@ -7,21 +7,12 @@
 # ================================================================================
 
 # INPUT HERB SPECIFICATION (Chenopodium album):
-Herb Urdu & Vernacular Name:                 [باتھو، بتھوا]
-Scientific Botanical Name:                   [Chenopodium album]
-Similar/False Products Adultrants			 [Chenopodium quinoa،Chenopodium ficifolium،Chenopodium glaucum]
+Herb Urdu & Vernacular Name:                 [پنرنوا]
+Scientific Botanical Name:                   [Boerhavia diffusa]
+Similar/False Products Adultrants			 [Trianthema portulacastrum,بسکھپرا, اِٹ سِٹ, Commicarpus plumbagineus, Boerhavia repens,Boerhavia coccinea]
 Important Note : 
 1. In markets this product has very mixign confusing, false claims so each product shoud have picture which sell into the market 
-2. Also search light on each cinnamon quills ,varaety of Bark, Ca,bium, Sapwood, Heartwood, Growth Rings etc whch also sell on market quality
-3. Help Sites for your easy refrence but do your own complete research. Sites below but not limited to :
-	a. https://en.wikipedia.org/wiki/Cinnamon
-	b. https://pmc.ncbi.nlm.nih.gov/articles/PMC3983393/
-	c. https://spicesinc.com/blogs/4-types-cinnamon
-	d. https://www.inaturalist.org/taxa/774822-Cinnamomum-cassia
-	e. https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463752-1/images
-	
-	
-
+2. Also define distinguish with paksitan herb baskhapra, it sit etc so reader can identify.
 
 ================================================================================
 # MASTER OPERATIONAL INSTRUCTIONS & COMPLIANCE MANDATE

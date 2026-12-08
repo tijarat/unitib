@@ -1,0 +1,38 @@
+TITLE: تحقیقاتِ مفردات: پنرنوا (Boerhavia diffusa) — ماہیت، شناخت، مزاج، افعال، استعمالات اور طبی تحقیقات
+SEO Title: پنرنوا (Boerhavia diffusa): خواص، فوائد و بسکھپرا سے فرق
+SHORT_DESCRIPTION: پنرنوا (Boerhavia diffusa) پر جامع تحقیقی مونوگراف: طب یونانی و آیوروید، گردوں کا تحفظ، بسکھپرا و اِٹ سِٹ سے فرق اور 55 کتب کے شواہد۔
+SEO Description: پنرنوا (Boerhavia diffusa) پر جامع تحقیقی مونوگراف: طب یونانی و آیوروید، گردوں کا تحفظ، بسکھپرا و اِٹ سِٹ سے فرق اور 55 کتب کے شواہد۔
+LABELS: پنرنوا, گدہ پورنا, بسکھپرا, اِٹ سِٹ, Boerhavia diffusa, Punarnava, Trianthema portulacastrum, طب یونانی, مفردات, Pharmacognosy, UniTib Research
+Search Keywords / Labels: پنرنوا, گدہ پورنا, بسکھپرا, اِٹ سِٹ, Boerhavia diffusa, Punarnava, Trianthema portulacastrum, طب یونانی, مفردات, Pharmacognosy, UniTib Research
+SLUG: https://www.unitib.com/2026/12/boerhavia-diffusa-punarnava-biskhapra-benefits.html
+Post Slug: boerhavia-diffusa-punarnava-biskhapra-benefits
+HERB_URDU: پنرنوا
+HERB_LATIN: Boerhavia diffusa L.
+ENGLISH_SUBTITLE: Boerhavia diffusa L. (Punarnava / Spreading Hogweed / Red Spiderling) — An Exhaustive Evidence-Based Phytopharmacological & Unani Research Monograph
+
+HTML_PARAGRAPHS:
+<p><strong>پنرنوا / گدہ پورنا / شوثھ گھنی (<em>Boerhavia diffusa</em> L. / خاندانِ نِکٹا جینیسی Nyctaginaceae)</strong> برصغیر پاک و ہند کی وہ شہرۂ آفاق اور تجدیدِ حیات بخش بوٹی ہے جسے آیوروید میں <strong>"پُنَرنَوا" (Punarnava — یعنی جسم کو ازسرِنو جوان کرنے والی)</strong> اور طبِ یونانی میں <strong>"تخریجِ استسقاء و مقویِ گردہ و جگر"</strong> کے طور پر صدیوں سے انتہائی معتبر مقام حاصل ہے۔ اس کے گہرے گلابی مائل سرخ باریک پھول، چپچپے پانچ زاویہ دار پھل (Anthocarps) اور مضبوط زمین دوز موسلہ جڑ گردے کے ورم، یوریا و کریٹینین کی زیادتی، یرقان اور استسقاء (جسم میں پانی بھرنے) کے لیے اکسیر تسلیم کی جاتی ہے۔</p>
+<p>جدید فائیٹو کیمسٹری اور نیفرولوجی ریسرچ نے ثابت کیا ہے کہ پنرنوا کی جڑوں میں نایاب روٹینوئڈز <strong>بوئرہاوینونز (Boeravinones A–J)</strong>، الکلائڈ <strong>پنرنوئن (Punarnavine)</strong>، یوروسولک ایسڈ اور بیٹا سائیٹوسٹیرول وافر پائے جاتے ہیں جو گردوں کے گلومیرولر فلٹریشن (GFR) کو بہتر بنانے، جگر کے خلیات کی مرمت اور سوزش ختم کرنے میں بے مثال کردار ادا کرتے ہیں۔ اس تحقیقی مونوگراف میں پاکستانی مارکیٹ میں پائی جانے والی سب سے بڑی غلط فہمی—یعنی اصلی پنرنوا (<em>Boerhavia diffusa</em>) بمقابلہ <strong>بسکھپرا / اِٹ سِٹ (<em>Trianthema portulacastrum</em>)</strong>، <em>Boerhavia repens</em>، <em>Boerhavia coccinea</em> اور <em>Commicarpus plumbagineus</em>—کا تصویری و سائنسی فرق، 55 کتب کے اصل نصوص اور کلینیکل ٹرائلز کا 20 ابواب میں مفصل احاطہ کیا گیا ہے۔ مزید معلومات پر MORE INFO: <a href="https://www.unitib.com/2026/12/boerhavia-diffusa-punarnava-biskhapra-benefits.html">https://www.unitib.com/2026/12/boerhavia-diffusa-punarnava-biskhapra-benefits.html</a></p>
+
+MEDIA_ASSETS_SLUGS:
+*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Boerhavia diffusa\261208\media* use following slugs:
+-- Image1 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_root.webp"
+-- Image2 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_leaves.webp"
+-- Image3 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_flowers_fruits.webp"
+-- Image4 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_plant_habit.webp"
+-- Image5 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_market_comparison.webp"
+-- Image6 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_global_map.webp"
+-- Image1 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_root.png"
+-- Image2 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_leaves.png"
+-- Image3 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_flowers_fruits.png"
+-- Image4 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_plant_habit.png"
+-- Image5 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_market_comparison.png"
+-- Image6 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_global_map.png"
+-- Image1 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_root.jpg"
+-- Image2 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_leaves.jpg"
+-- Image3 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_flowers_fruits.jpg"
+-- Image4 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_plant_habit.jpg"
+-- Image5 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_market_comparison.jpg"
+-- Image6 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Boerhavia%20diffusa/261208/media/boerhavia_diffusa_global_map.jpg"
+
+CREATOR: "UniTib.Com Archive"
