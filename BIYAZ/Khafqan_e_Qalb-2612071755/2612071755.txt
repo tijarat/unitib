@@ -1,0 +1,26 @@
+1. Suggested Slug: khafqan-e-qalb-nabd-tezi-unani-ayurvedic-mizaj-diagnosis.html
+2. Keywords Comma Separated less than 200 chars: خفقان قلب, نبض کا تیز چلنا, تشخیص نبض, مزاج اور خفقان, خفقان حار, خفقان سوداوی, خفقان معدوی, ہردروگ, ناڑی پریکشا, خمیرہ ابریشم, خمیرہ گاؤزبان, بادرنجبویہ, دواء المسک, ارجنارسٹ
+   (حروف کی تعداد: 175)
+3. Title: خفقانِ قلب یا نبض کا تیز چلنا: تشخیصِ نبض، مزاجی اسباب اور دس اکابر اطبائے یونانی و آیوروید کا علاجی جائزہ
+4. Search Description not more than 150 character: خفقانِ قلب یا نبض کا تیز چلنا: قدیم اطباء کی تشخیصِ نبض، مزاجی تعلق، آیورویدک ہردروگ اور دس اکابر حکماء کے مجربات کا مکمل جائزہ۔
+   (حروف کی تعداد: 128)
+5. SEO Keywords:
+	a.	خفقان قلب : 12
+	a.	نبض کا تیز چلنا : 4
+	a.	تشخیص نبض : 4
+	a.	مزاج اور خفقان : 1
+	a.	خفقان حار : 11
+	a.	خفقان سوداوی : 4
+	a.	خفقان معدوی : 4
+	a.	ہردروگ : 8
+	a.	ناڑی پریکشا : 6
+	a.	خمیرہ ابریشم : 6
+	a.	خمیرہ گاؤزبان : 4
+	a.	بادرنجبویہ : 7
+	a.	دواء المسک : 4
+	a.	ارجنارسٹ : 3
+6. Images URL :
+		https://raw.githubusercontent.com/tijarat/unitib/main/BIYAZ/Khafqan_e_Qalb-2612071755/images/hero_khafqan_qalb_ecg_overview.jpg
+		https://raw.githubusercontent.com/tijarat/unitib/main/BIYAZ/Khafqan_e_Qalb-2612071755/images/khafqan_unani_mizaj_causes.jpg
+		https://raw.githubusercontent.com/tijarat/unitib/main/BIYAZ/Khafqan_e_Qalb-2612071755/images/tachycardia_types_ecg_comparison.jpg
+		https://raw.githubusercontent.com/tijarat/unitib/main/BIYAZ/Khafqan_e_Qalb-2612071755/images/unani_cardiac_tonics_herbs.jpg

@@ -6,10 +6,10 @@
 # BASE PROJECT ROOT: C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat
 # ================================================================================
 
-# INPUT HERB SPECIFICATION (Ferula assa-foetida L.):
-Herb Urdu & Vernacular Name:                 [کنڈیاری, مہوکڑی,بھٹ کٹائی, موکڑی ]
-Scientific Botanical Name:                   [Solanum virginianum]
-Similar/False Products Adultrants			 [Solanum viarum]
+# INPUT HERB SPECIFICATION (Chenopodium album):
+Herb Urdu & Vernacular Name:                 [باتھو، بتھوا]
+Scientific Botanical Name:                   [Chenopodium album]
+Similar/False Products Adultrants			 [Chenopodium quinoa،Chenopodium ficifolium،Chenopodium glaucum]
 Important Note : 
 1. In markets this product has very mixign confusing, false claims so each product shoud have picture which sell into the market 
 2. Also search light on each cinnamon quills ,varaety of Bark, Ca,bium, Sapwood, Heartwood, Growth Rings etc whch also sell on market quality

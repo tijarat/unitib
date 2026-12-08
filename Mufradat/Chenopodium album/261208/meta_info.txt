@@ -1,0 +1,41 @@
+TITLE: تحقیقاتِ مفردات: باتھو / بتھوا (Chenopodium album) — ماہیت، شناخت، مزاج، افعال، استعمالات اور طبی تحقیقات
+SEO Title: باتھو / بتھوا (Chenopodium album): خواص، فوائد و تحقیق
+SHORT_DESCRIPTION: باتھو / بتھوا (Chenopodium album) پر جامع تحقیقی مونوگراف: طب یونانی و آیوروید، غذائیت، کوئنوا سے فرق، کیمیائی اجزاء اور 55 کتب کے شواہد۔
+SEO Description: باتھو / بتھوا (Chenopodium album) پر جامع تحقیقی مونوگراف: طب یونانی و آیوروید، غذائیت، کوئنوا سے فرق، کیمیائی اجزاء اور 55 کتب کے شواہد۔
+LABELS: باتھو, بتھوا, سرمق, Chenopodium album, Bathua, Lambs Quarters, طب یونانی, مفردات, ادویہ مفردہ, Pharmacognosy, UniTib Research
+Search Keywords / Labels: باتھو, بتھوا, سرمق, Chenopodium album, Bathua, Lambs Quarters, طب یونانی, مفردات, ادویہ مفردہ, Pharmacognosy, UniTib Research
+SLUG: https://www.unitib.com/2026/12/chenopodium-album-bathu-bathua-benefits.html
+Post Slug: chenopodium-album-bathu-bathua-benefits
+HERB_URDU: باتھو / بتھوا
+HERB_LATIN: Chenopodium album L.
+ENGLISH_SUBTITLE: Chenopodium album L. (Lamb's Quarters / White Goosefoot / Bathua) — An Exhaustive Evidence-Based Phytopharmacological & Unani Research Monograph
+
+HTML_PARAGRAPHS:
+<p><strong>باتھو / بتھوا (<em>Chenopodium album</em> L. / خاندانِ امرانتھیسی Amaranthaceae)</strong> برصغیر پاک و ہند اور قدیم یوریشیا کی وہ معروف اور کثیر المقاصد موسمِ سرما کی سبزی اور ادویاتی نبات ہے جسے طبِ یونانی میں <strong>"سرمق"</strong> اور <strong>"قطف"</strong> جبکہ آیوروید میں <strong>"واستوکا" (Vastuka)</strong> اور سبزیوں کا سردار قرار دیا گیا ہے۔ سردیوں میں گندم کی فصلوں اور باغات میں خودرو اگنے والی اس بوٹی کے پتے چوڑے، تکون یا ہیرے کی شکل کے (Rhomboid-ovate) اور ہلکی سفیدی مائل گرد آلود تہہ (Farinose coating) سے ڈھکے ہوتے ہیں، جبکہ اس کے باریک چمکدار کالے بیج غذائیت اور دوا سازی دونوں میں انتہائی قیمتی شمار ہوتے ہیں۔</p>
+<p>طبِ یونانی کے اطباء نے باتھو کو سرد و تر درجہ اول، ملینِ طبع، دافعِ قبض، مصفیِ خون، مدّرِ بول و حیض اور مصلحِ جگر و طحال تسلیم کیا ہے، جبکہ جدید نیوٹریشنل سائنس اور فارماکولوجی نے ثابت کیا ہے کہ اس میں وٹامن A، وٹامن C، فولاد (Iron)، کیلشیم، فلیوونائڈز (Quercetin, Kaempferol)، فائٹو ایکڈیسٹیرائڈز (Ecdysterone) اور غذائی ریشہ وافر مقدار میں موجود ہوتا ہے۔ مزید معلومات پر MORE INFO: <a href="https://www.unitib.com/2026/12/chenopodium-album-bathu-bathua-benefits.html">https://www.unitib.com/2026/12/chenopodium-album-bathu-bathua-benefits.html</a></p>
+
+MEDIA_ASSETS_SLUGS:
+*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Chenopodium album\261208\media* use following slugs:
+-- Image1 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_leaves.webp"
+-- Image2 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_seeds.webp"
+-- Image3 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_flowers.webp"
+-- Image4 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_stem_root.webp"
+-- Image5 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_plant_habit.webp"
+-- Image6 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_market_comparison.webp"
+-- Image7 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_global_map.webp"
+-- Image1 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_leaves.png"
+-- Image2 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_seeds.png"
+-- Image3 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_flowers.png"
+-- Image4 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_stem_root.png"
+-- Image5 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_plant_habit.png"
+-- Image6 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_market_comparison.png"
+-- Image7 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_global_map.png"
+-- Image1 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_leaves.jpg"
+-- Image2 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_seeds.jpg"
+-- Image3 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_flowers.jpg"
+-- Image4 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_stem_root.jpg"
+-- Image5 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_plant_habit.jpg"
+-- Image6 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_market_comparison.jpg"
+-- Image7 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Chenopodium%20album/261208/media/chenopodium_album_global_map.jpg"
+
+CREATOR: "UniTib.Com Archive"
