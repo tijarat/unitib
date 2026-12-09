@@ -22,7 +22,7 @@ with open(GEOJSON_PATH, 'r', encoding='utf-8') as f:
 
 fig, ax = plt.subplots(figsize=(16, 9.2), dpi=300)
 fig.patch.set_facecolor('#F8F9FA')
-ax.set_facecolor('#EBF5FB')
+ax.set_facecolor('#B9D7EA')
 
 def extract_polygons(geom):
     coords_list = []
@@ -62,10 +62,10 @@ for feat in geojson['features']:
         else:
             default_patches.append(patch)
 
-ax.add_collection(PatchCollection(default_patches, facecolor='#EAECEE', edgecolor='#BDC3C7', linewidth=0.45, zorder=2))
-ax.add_collection(PatchCollection(pantropical_nat, facecolor='#A9DFBF', edgecolor='#27AE60', linewidth=0.75, zorder=3))
-ax.add_collection(PatchCollection(native_americas, facecolor='#5DADE2', edgecolor='#1B4F72', linewidth=0.85, zorder=4))
-ax.add_collection(PatchCollection(south_asia_core, facecolor='#196F3D', edgecolor='#0E4B25', linewidth=1.25, zorder=5))
+ax.add_collection(PatchCollection(default_patches, facecolor='#F2F4F4', edgecolor='#566573', linewidth=0.8, zorder=2))
+ax.add_collection(PatchCollection(pantropical_nat, facecolor='#A9DFBF', edgecolor='#145A32', linewidth=0.9, zorder=3))
+ax.add_collection(PatchCollection(native_americas, facecolor='#F5B7B1', edgecolor='#922B21', linewidth=1.0, zorder=4))
+ax.add_collection(PatchCollection(south_asia_core, facecolor='#145A32', edgecolor='#0B3B1E', linewidth=1.3, zorder=5))
 
 ax.set_xlim(-128, 158)
 ax.set_ylim(-56, 65)
