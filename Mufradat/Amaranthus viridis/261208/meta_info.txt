@@ -1,0 +1,35 @@
+SEO_TITLE: سبز چولائی (Amaranthus viridis) — مکمل تحقیقی مونوگراف | UniTib
+SHORT_DESCRIPTION: سبز چولائی (Amaranthus viridis) کے نباتاتی، طبِ یونانی، آیورویدک، کیمیائی و کلینیکل خواص اور لال چولائی، بسکھپرا و باتھو سے امتیاز کی مکمل تحقیق۔
+LABELS: مفرداتِ نباتیہ, سبز چولائی, Amaranthus viridis, چولائی, طب یونانی, آیورویدک, سبزیاں, جگر و معدہ
+SLUG: amaranthus-viridis-sabz-chulai-urdu-monograph
+CANONICAL_URDU_NAME: سبز چولائی
+SCIENTIFIC_NAME: Amaranthus viridis L.
+FAMILY: Amaranthaceae
+
+MEDIA_ASSETS_SLUGS:
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_leaves_habit.webp
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_leaves_habit.png
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_leaves_habit.jpg
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_flowers_spikes.webp
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_flowers_spikes.png
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_flowers_spikes.jpg
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_seeds.webp
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_seeds.png
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_seeds.jpg
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_root_habit.webp
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_root_habit.png
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_root_habit.jpg
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_cruentus_spinosus.webp
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_cruentus_spinosus.png
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_cruentus_spinosus.jpg
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_baskhapra_bathu.webp
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_baskhapra_bathu.png
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_baskhapra_bathu.jpg
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_global_map.webp
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_global_map.png
+- https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_global_map.jpg
+
+HTML_PARAGRAPHS:
+<p dir="rtl"><strong>سبز چولائی</strong> (سائنسی نام: <em>Amaranthus viridis</em> L.، خاندان: Amaranthaceae) برِصغیر پاک و ہند، مشرقِ وسطیٰ اور دنیا کے گرم و معتدل خطوں میں صدیوں سے بطورِ غذا و دوا معروف ایک نہایت قیمتی، بے کانٹا، سبز پتے دار خود رو و کاشتہ نبات ہے۔ طبِ یونانی میں اسے سرد و تر مزاج کے ساتھ مسکنِ صفرا، ملطفِ خون، مدرِ بول اور مقویِ جگر مانا جاتا ہے جبکہ جدید فائٹو کیمسٹری اس میں پولی فینولز، روٹین، کوئرسیٹن، بیٹالینز، وٹامن سی، آئرن، کیلشیم اور امارانتھین جیسے حیاتیاتی مرکبات کی تصدیق کرتی ہے۔</p>
+<p dir="rtl">پاکستان اور برِصغیر کی منڈیوں میں سبز چولائی (<em>Amaranthus viridis</em>) کو اکثر لال چولائی (<em>Amaranthus cruentus</em>)، کانٹے دار چولائی (<em>Amaranthus spinosus</em>)، باتھو (<em>Chenopodium album</em>) اور بسکھپرا / اِٹ سِٹ (<em>Trianthema portulacastrum</em> / <em>Boerhavia diffusa</em>) کے ساتھ خلط ملط کر دیا جاتا ہے۔ اس جامع 20 ابواب پر مشتمل تحقیقی مونوگراف میں اصل نباتاتی شناخت، بازار میں پائے جانے والے متبادلات کا تصویری تقابل، 55 کلاسیکی و جدید طبی کتب کے مستند نصوص، اور کلینیکل حفاظت کا مکمل علمی جائزہ پیش کیا گیا ہے۔</p>
+<p dir="rtl">مزید تفصیلی تحقیقی مضامین اور مفرداتِ نباتیہ کی مکمل سیریز کے لیے وزٹ کریں: <a href="https://www.unitib.com/" target="_blank" rel="noopener">MORE INFO — UniTib.com</a></p>

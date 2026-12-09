@@ -7,9 +7,10 @@
 # ================================================================================
 
 # INPUT HERB SPECIFICATION (Chenopodium album):
-Herb Urdu & Vernacular Name:                 [پہاڑی چونگاں]
-Scientific Botanical Name:                   [Caralluma tuberculata]
-Similar/False Products Adultrants			 [Caralluma edulis, Euphorbia tirucalli, Euphorbia royleana, Euphorbia caducifolia, Cynanchum viminale, Periploca aphylla, Leptadenia pyrotechnica]
+Herb Urdu & Vernacular Name:                 [سبز چولائی]
+Scientific Botanical Name:                   [Amaranthus viridis]
+Similar/False Products Adultrants			 [Amaranthus cruentus (Red Chulai) and othe rAmarnthus species in Subcntinent)
+]
 Important Note : 
 1. In markets this product has very mixign confusing, false claims so each product shoud have picture which sell into the market 
 2. Also define distinguish with paksitan herb baskhapra, it sit etc so reader can identify.
