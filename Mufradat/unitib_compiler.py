@@ -139,6 +139,18 @@ def build_master_html(base_dir: Path, meta: dict) -> Path:
 
     body_content = "\n\n".join(clean_body_parts)
     github_raw_base = compute_github_raw_base(base_dir)
+
+    # Rewrite all relative media/ image sources in compiled HTML to full GitHub Raw URLs (.webp preferred)
+    body_soup = BeautifulSoup(body_content, "html.parser")
+    media_dir = base_dir / "media"
+    for img in body_soup.find_all("img"):
+        src = img.get("src", "")
+        if src.startswith("media/") or not src.startswith("http"):
+            stem = Path(src).stem
+            target_name = f"{stem}.webp" if (media_dir / f"{stem}.webp").exists() else Path(src).name
+            img["src"] = f"{github_raw_base}/{target_name}"
+    body_content = str(body_soup)
+
     hero_filename = resolve_hero_image(base_dir, meta)
     hero_url = f"{github_raw_base}/{hero_filename}"
 
@@ -268,7 +280,7 @@ FULL SLUG URL:
 }}
 </script>
 """
-    sci_slug = base_dir.parent.name.replace(" ", "_")
+    sci_slug = base_dir.parent.name.replace("-", "_").replace(" ", "_")
     out_html_path = base_dir / f"{sci_slug}_Monograph.html"
     out_html_path.write_text(html_doc, encoding="utf-8")
     print(f"[HTML Output] Compiled master HTML: {out_html_path} ({out_html_path.stat().st_size:,} bytes)")
@@ -520,7 +532,7 @@ def convert_html_to_docx(base_dir: Path, html_path: Path, meta: dict) -> Path:
                 apply_paragraph_formatting(p, "right", 240, 1, 3)
                 process_inline(p, elem, 11, False, False, (100, 100, 100))
 
-    sci_slug = base_dir.parent.name.replace(" ", "_")
+    sci_slug = base_dir.parent.name.replace("-", "_").replace(" ", "_")
     docx_path = base_dir / f"{sci_slug}_Monograph.docx"
     doc.save(str(docx_path))
     try:

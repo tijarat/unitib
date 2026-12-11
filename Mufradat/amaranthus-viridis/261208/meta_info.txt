@@ -4,7 +4,7 @@ SHORT_DESCRIPTION: سبز چولائی (Amaranthus viridis) پر جامع تحق
 SEO Description: سبز چولائی (Amaranthus viridis) پر جامع تحقیقی مونوگراف: جگر و صفرا میں فوائد، لال چولائی، بسکھپرا و باتھو سے فرق اور 55 کتب کے شواہد۔
 LABELS: سبز چولائی, چولائی, بقلة اليمانية, Amaranthus viridis, Amaranthus cruentus, Amaranthus spinosus, بسکھپرا, باتھو, طب یونانی, مفردات, UniTib Research
 Search Keywords / Labels: سبز چولائی, چولائی, بقلة اليمانية, Amaranthus viridis, Amaranthus cruentus, Amaranthus spinosus, بسکھپرا, باتھو, طب یونانی, مفردات, UniTib Research
-SLUG: https://www.unitib.com/2026/12/amaranthus-viridis-slender-amaranth-sabz-chulai-benefits.html
+SLUG: https://www.unitib.com/2026/12/amaranthus-viridis-amaranth-chulai-benefits.html
 Post Slug: amaranthus-viridis-slender-amaranth-sabz-chulai-benefits
 HERB_URDU: سبز چولائی
 HERB_LATIN: Amaranthus viridis L. (syn. Amaranthus gracilis Desf.)
@@ -16,27 +16,27 @@ HTML_PARAGRAPHS:
 <p>پاکستانی سبزی منڈیوں اور کھیتوں میں سبز چولائی (<em>Amaranthus viridis</em>) کو اکثر لال چولائی (<em>Amaranthus cruentus</em>)، کانٹے دار چولائی (<em>Amaranthus spinosus</em>)، باتھو (<em>Chenopodium album</em>) اور بسکھپرا / اِٹ سِٹ (<em>Trianthema portulacastrum</em> / <em>Boerhavia diffusa</em>) کے ساتھ خلط ملط کر دیا جاتا ہے۔ اس تحقیقی مونوگراف میں اصل نباتاتی شناخت، بازار میں بکنے والے متبادلات کا تصویری تقابل، 55 مستند کتب کے شواہد اور جدید کلینیکل ریسرچ کا 20 ابواب میں مفصل احاطہ کیا گیا ہے۔ مزید معلومات پر MORE INFO: <a href="https://www.unitib.com/2026/12/amaranthus-viridis-slender-amaranth-sabz-chulai-benefits.html">https://www.unitib.com/2026/12/amaranthus-viridis-slender-amaranth-sabz-chulai-benefits.html</a></p>
 
 MEDIA_ASSETS_SLUGS:
-*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Amaranthus viridis\261208\media* use following slugs:
--- Image1 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_leaves_habit.webp"
--- Image2 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_flowers_spikes.webp"
--- Image3 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_seeds.webp"
--- Image4 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_root_habit.webp"
--- Image5 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_cruentus_spinosus.webp"
--- Image6 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_baskhapra_bathu.webp"
--- Image7 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_global_map.webp"
--- Image1 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_leaves_habit.png"
--- Image2 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_flowers_spikes.png"
--- Image3 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_seeds.png"
--- Image4 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_root_habit.png"
--- Image5 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_cruentus_spinosus.png"
--- Image6 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_baskhapra_bathu.png"
--- Image7 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_global_map.png"
--- Image1 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_leaves_habit.jpg"
--- Image2 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_flowers_spikes.jpg"
--- Image3 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_seeds.jpg"
--- Image4 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_root_habit.jpg"
--- Image5 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_cruentus_spinosus.jpg"
--- Image6 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_vs_baskhapra_bathu.jpg"
--- Image7 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/Amaranthus%20viridis/261208/media/amaranthus_viridis_global_map.jpg"
+*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\amaranthus-viridis\261208\media* use following slugs:
+-- Image1 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_leaves_habit.webp"
+-- Image2 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_flowers_spikes.webp"
+-- Image3 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_seeds.webp"
+-- Image4 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_root_habit.webp"
+-- Image5 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_vs_cruentus_spinosus.webp"
+-- Image6 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_vs_baskhapra_bathu.webp"
+-- Image7 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_global_map.webp"
+-- Image1 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_leaves_habit.png"
+-- Image2 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_flowers_spikes.png"
+-- Image3 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_seeds.png"
+-- Image4 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_root_habit.png"
+-- Image5 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_vs_cruentus_spinosus.png"
+-- Image6 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_vs_baskhapra_bathu.png"
+-- Image7 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_global_map.png"
+-- Image1 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_leaves_habit.jpg"
+-- Image2 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_flowers_spikes.jpg"
+-- Image3 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_seeds.jpg"
+-- Image4 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_root_habit.jpg"
+-- Image5 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_vs_cruentus_spinosus.jpg"
+-- Image6 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_vs_baskhapra_bathu.jpg"
+-- Image7 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/amaranthus-viridis/261208/media/amaranthus_viridis_global_map.jpg"
 
 CREATOR: "UniTib.Com Archive"

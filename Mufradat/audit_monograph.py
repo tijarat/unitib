@@ -16,7 +16,9 @@ from PIL import Image
 
 def run_audit(base_dir: Path) -> bool:
     errors = []
-    sci_slug = base_dir.parent.name.replace(" ", "_").lower()
+    if " " in base_dir.parent.name or base_dir.parent.name != base_dir.parent.name.lower():
+        errors.append(f"Directory name '{base_dir.parent.name}' must be lowercase hyphenated (e.g. 'amaranthus-viridis'), no spaces!")
+    sci_slug = base_dir.parent.name.replace("-", "_").replace(" ", "_").lower()
     sci_prefix = sci_slug.split("_")[0]
 
     # 1. meta_info.txt checks
@@ -84,6 +86,8 @@ def run_audit(base_dir: Path) -> bool:
             src = img.get("src", "")
             if "blogger.googleusercontent.com" in src:
                 continue
+            if not src.startswith("https://raw.githubusercontent.com/"):
+                errors.append(f"HTML <img> src is NOT a full GitHub Raw URL: '{src}'")
             fname = Path(urllib.parse.urlparse(src).path).name
             if not (media_dir / fname).exists():
                 errors.append(f"Referenced image missing in media/: {fname} (from src='{src}')")

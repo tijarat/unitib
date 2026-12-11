@@ -1,0 +1,42 @@
+TITLE: تحقیقاتِ مفردات: کالا زیرہ / زیرہ سیاہ (Elwendia persica) — ماہیت، شناخت، مزاج، افعال، استعمالات اور کلونجی و کاراوے سے تفریق
+SEO Title: کالا زیرہ (Elwendia persica): خواص، فوائد و پہچان
+SHORT_DESCRIPTION: کالا زیرہ (Elwendia persica / Black Cumin) پر جامع تحقیقی مونوگراف: ہاضمہ، بالوں اور صحت کے فوائد، کلونجی و کاراوے سے فرق اور 55 کتب کے شواہد۔
+SEO Description: کالا زیرہ (Elwendia persica / Black Cumin) پر جامع تحقیقی مونوگراف: ہاضمہ، بالوں اور صحت کے فوائد، کلونجی و کاراوے سے فرق اور 55 کتب کے شواہد۔
+LABELS: کالا زیرہ, زیرہ سیاہ, شاہی زیرہ, Elwendia persica, Bunium persicum, black cumin, black cumin seed, black cumin oil, کلونجی, کاراوے, طب یونانی, مفردات, UniTib Research
+Search Keywords / Labels: کالا زیرہ, زیرہ سیاہ, شاہی زیرہ, Elwendia persica, Bunium persicum, black cumin, black cumin seed, black cumin oil, کلونجی, کاراوے, طب یونانی, مفردات, UniTib Research
+SLUG: https://www.unitib.com/2026/12/elwendia-persica-black-cumin-kala-zeera-benefits.html
+Post Slug: elwendia-persica-black-cumin-kala-zeera-benefits
+HERB_URDU: کالا زیرہ / زیرہ سیاہ
+HERB_LATIN: Elwendia persica (Boiss.) Pimenov & Kljuykov (syn. Bunium persicum)
+ENGLISH_SUBTITLE: Elwendia persica (syn. Bunium persicum / Black Cumin / Kala Zeera) — An Exhaustive Evidence-Based Phytopharmacological, Toxicological & Unani Research Monograph
+HERO_IMAGE: elwendia_persica_seeds.webp
+
+HTML_PARAGRAPHS:
+<p><strong>کالا زیرہ / زیرہ سیاہ / شاہی زیرہ (<em>Elwendia persica</em> (Boiss.) Pimenov &amp; Kljuykov، مترادف: <em>Bunium persicum</em>، خاندان Apiaceae)</strong> پاکستان کے بلند پہاڑی خطوں (گلگت بلتستان، چترال، سوات، کشمیر)، ایران اور وسطی ایشیا کا ایک قیمتی کوہستانی مصالحہ اور کلاسیکی یونانی دوا ہے۔ طبِ یونانی میں اسے کمونِ کرمانی / کمونِ اسود کے تحت گرم و خشک مزاج کے ساتھ کاسرِ ریاح، ہاضم، مقویِ معدہ، مدرِ بول اور محرکِ اشتہا مانا جاتا ہے جبکہ اس کا روغن اور خلاصہ جدید تحقیق میں اینٹی آکسیڈنٹ، اینٹی مائیکروبیل اور جلد و بالوں کی صحت کے لیے بھی زیرِ مطالعہ ہے۔</p>
+<p>عالمی و مقامی منڈیوں میں انگریزی اصطلاح "Black Cumin" اور اردو "کالا زیرہ" کے تحت شدید ابہام پایا جاتا ہے، جہاں اصلی پہاڑی کالا زیرہ (<em>Elwendia persica</em>) کو اکثر ولایتی کاراوے (<em>Carum carvi</em>)، کلونجی (<em>Nigella sativa</em> — جسے انگریزی میں بھی black cumin seed کہا جاتا ہے)، کالی جیڑی (<em>Centratherum anthelminticum</em>) اور سفید زیرے (<em>Cuminum cyminum</em>) کے ساتھ خلط ملط کر دیا جاتا ہے۔ اس 20 ابواب پر مشتمل تحقیقی مونوگراف میں ہر قسم کی تصویری شناخت، ذائقہ و خوشبو کے فرق، بازار کے نرخ، 55 کتب کے نصوص اور کلینیکل شواہد پیش کیے گئے ہیں۔ مزید معلومات پر MORE INFO: <a href="https://www.unitib.com/2026/12/elwendia-persica-black-cumin-kala-zeera-benefits.html">https://www.unitib.com/2026/12/elwendia-persica-black-cumin-kala-zeera-benefits.html</a></p>
+
+MEDIA_ASSETS_SLUGS:
+*Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\elwendia-persica\261211\media* use following slugs:
+-- Image1 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_seeds.webp"
+-- Image2 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_flowers_umbels.webp"
+-- Image3 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_leaves_stem.webp"
+-- Image4 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_tuber_root.webp"
+-- Image5 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_vs_carum_cuminum.webp"
+-- Image6 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_vs_nigella_kalijiri.webp"
+-- Image7 SLUG (.webp): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_global_map.webp"
+-- Image1 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_seeds.png"
+-- Image2 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_flowers_umbels.png"
+-- Image3 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_leaves_stem.png"
+-- Image4 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_tuber_root.png"
+-- Image5 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_vs_carum_cuminum.png"
+-- Image6 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_vs_nigella_kalijiri.png"
+-- Image7 SLUG (.png): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_global_map.png"
+-- Image1 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_seeds.jpg"
+-- Image2 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_flowers_umbels.jpg"
+-- Image3 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_leaves_stem.jpg"
+-- Image4 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_tuber_root.jpg"
+-- Image5 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_vs_carum_cuminum.jpg"
+-- Image6 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_vs_nigella_kalijiri.jpg"
+-- Image7 SLUG (.jpg): "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/elwendia-persica/261211/media/elwendia_persica_global_map.jpg"
+
+CREATOR: "UniTib.Com Archive"

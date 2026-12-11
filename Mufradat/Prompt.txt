@@ -191,7 +191,8 @@ Document all 3 Chinese classics (*Mawangdui Silk Texts*, *Shennong Ben Cao Jing*
 
 ### 9.5 Modern Subcontinental, Botanical & Pharmacognostical Compendia (برصغیر و جدید نباتاتی مراجع — 12 کتب: کتب 44 تا 55):
 Document all 12 botanical and pharmacognostical works (*Materia Medica of India and their Therapeutics*, *Indian Plants and Drugs*, *Indigenous Drugs of India*, *Indian Medicinal Plants*, *The Wealth of India*, *Indian Materia Medica*, *Review of Work on Indian Medicinal Plants*, *Glossary of Indian Medicinal Plants*, *Flora of Pakistan*, *Medicinal Plants of India*, *Compendium of Indian Medicinal Plants*, *Medicinal Plants of Bangladesh*).
-*Never fabricate citations or book contents. If a work lacks mention, provide an explicit academic negative exclusion note.*
+
+*Never fabricate citations or book contents. If a work lacks mention, provide an explicit "[book-name-in-urdu] میں [پودے کا نام اردو] کا ذکر نہیں ملتا۔"
 
 ## 10. Civilizational History & International Trade (تمدنی تاریخ، بین الاقوامی تجارت اور ثقافتی پس منظر)
 - Ancient trade networks (Maritime Spice Route, Silk Road, Trans-Saharan routes, Incense Trail).
@@ -282,6 +283,7 @@ Provide an exhaustive APA-7th reference list organized into:
 1. RESEARCH INTEGRITY & ZERO FABRICATION (تحقیقی دیانت داری اور عدم تصنع — لازمی قانون):
    - Never exaggerate health benefits or claim an unproven cure.
    - Never fabricate citations, page numbers, quotations, authors, or DOIs.
+   - Use keywords provided in Master_Herb_Prompt.txt naturally. Avoid keyword stuffing. 
    - Strictly distinguish whole-herb preparations from isolated single chemical compounds.
    - Strictly separate in vitro / animal data from human clinical trial evidence.
    - SECTION 9 INTEGRITY RULE: Where a plant is genuinely documented in a canonical book, quote its exact verbatim text. Where a plant does NOT exist in an ancient, pre-historic, or geographically distinct treatise (e.g. ancient Vedic texts, Pharaonic Egyptian papyri, or early BCE Indian Samhitas for post-Islamic exotic imports like Behman Safed), NEVER fabricate verses, shlokas, or generic quotes. Instead, strictly provide an explicit **Scholarly Negative Exclusion Note (علمی نفی کی مدلل تصریح)** explaining the exact historical, botanical, and chronological reasons for its absence.
@@ -377,12 +379,13 @@ Every researched herb monograph must be delivered in complete multi-channel publ
      * Headings: Semantic `<h2>`, `<h3>`, `<h4>` without redundant inline color or align styles (theme handles `#bef7d6` pills and borders natively).
      * Body Paragraphs: Standard `<p>` tags (theme natively applies `text-align: justify;` and single line spacing).
    - Physical Section 3 Part Images: Every part in Section 3 must feature `<figure class="botanical-figure"><img src="media/..." alt="..."><figcaption>...</figcaption></figure>`.
+   - Use "Keywords to use in article for Enhanced SEO" from Master_Herb_Prompt.txt and place it naturaly. Avoid keyword stuffing.
 
 3. **Publication Metadata Text File (`meta_info.txt`)**:
    - `TITLE`: [تحقیقاتِ مفردات 009: [پودے کا نام اردو] — ماہیت، شناخت، مزاج، افعال، استعمالات اور طبی تحقیقات]
    - `SHORT_DESCRIPTION`: Search description under 150 characters strictly.
    - `LABELS`: Comma-separated tags (Herb name, scientific name, Unani, Ayurveda, clinical uses).
-   - `SLUG`: "https://www.unitib.com/[yyyy]/[mm]/[herb-scientific-name]-[herb-english-name]-[urdu-name-in-roman]-benefits.html"
+   - `SLUG`: "https://www.unitib.com/[yyyy]/[mm]/[herb-english-or-scientific-name]-[urdu-name-in-roman]-benefits.html"
    - `HTML_PARAGRAPHS`: Two HTML formatted highlight introductory paragraphs.
 		--	At the end of paragraph link to مزید معلومات ہر MORE INFO https://www.unitib.com/[year]/[month]/[SLUG]
    - *Images Created Under C:\Users\muhiuddin\OneDrive - Punjab Group of Colleges\Projects\UNITIB\Mufradat\Crocus sativus\261121\media*	use follwoing slugs
@@ -398,7 +401,13 @@ Every researched herb monograph must be delivered in complete multi-channel publ
 	   -- `Image2 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name2].jpg"
 	   -- `Image3 SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-name3].jpg"
 	   -- `Imagen SLUG`: "https://raw.githubusercontent.com/tijarat/unitib/main/Mufradat/[herb-scientific-name]/[YYMMDD]/media/[image-namen].jpg"
-   - `CREATOR`: "UniTib.Com Archive"	   
+   - `CREATOR`: "UniTib.Com Archive"
+4. **Prompt Output**: 
+	-	Confirm All mandatory Sections completed.
+	-	Confirm all images created succssfully and inserted into html and docx file.
+	-	Report of keyword used in the article and its frequency.
+	-	Confirms no keyword stuffing in the article.
+	-	Confirm article write naturaly as human not as ai.
 **Directory Structure for Herb Output**:
 Save all assets inside:
 `Mufradat\[herb-scientific-name]\[YYMMDD]\`
